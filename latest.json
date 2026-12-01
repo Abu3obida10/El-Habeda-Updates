@@ -1,9 +1,9 @@
 {
-  "versionCode": 2056,
-  "versionName": "1.12.3",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.3-2056/ElHabeda-1.12.3-2056.apk",
-  "sha256": "859f05f0ed1d78ac39004dfab687f9c89bc80a98d5572620749ddca4daee4618",
+  "versionCode": 2057,
+  "versionName": "1.12.4",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.4-2057/ElHabeda-1.12.4-2057.apk",
+  "sha256": "0fc6c2f5a7f44844efd4773ecf1566357e91ce9bb1af15a03b913c8bb73b27cf",
   "changelog": [
-    "1.12.3+56: room redesign (0025/0026), setup screen fix, screen stays on in game, portrait by default, acting card fixes, free-licence photos"
+    "1.12.4+57: acting game no longer jumps into the last deck, game hubs (higher/lower, odd one out, scramble), score count-up, prompt animations, mode catalog"
   ]
 }
