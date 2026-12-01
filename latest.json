@@ -1,9 +1,9 @@
 {
-  "versionCode": 2053,
-  "versionName": "1.12.0",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.0-2053/ElHabeda-1.12.0-2053.apk",
-  "sha256": "eb1b713af3d3b8b5ef2364b7334e3de8a9de484acc4232db00644cdfc0097b32",
+  "versionCode": 2055,
+  "versionName": "1.12.2",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.2-2055/ElHabeda-1.12.2-2055.apk",
+  "sha256": "08907fe28e475c7f02950739a27dcbec1b93eb19ce6cf0eed14624a10cba53ea",
   "changelog": [
-    "keep privacy/info pages link on the existing live Pages URL; only the update feed moves"
+    "0024 speed scoring (hundredths) + PATCH /saved; 1.12.2+55"
   ]
 }
