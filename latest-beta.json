@@ -1,9 +1,9 @@
 {
-  "versionCode": 2069,
-  "versionName": "1.12.16",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.16-2069/ElHabeda-1.12.16-2069.apk",
-  "sha256": "a4b2c6b696f6e005e3f1e45f16de937676cd5176f651b6a53960189d0db632cb",
+  "versionCode": 2070,
+  "versionName": "1.12.17",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.17-2070/ElHabeda-1.12.17-2070.apk",
+  "sha256": "148da94ed57bf6b39c4b3a421ad3a2f46b32bee5e2ed097b2a316ca1dfa88b4e",
   "changelog": [
-    "1.12.16+69 (تجريبية): رسالة الخطأ بقت بتظهر نصها الحقيقي من غير خط تحتها عشان نعرف سبب المشكلة"
+    "1.12.17+70 (تجريبية): شاشات الانتظار الجديدة في الغرفة، وشلنا التمويه التقيل من صورة البداية، ورسالة الخطأ بقت بتذكر مكان المشكلة"
   ]
 }
