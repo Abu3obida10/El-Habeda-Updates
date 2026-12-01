@@ -1,11 +1,9 @@
 {
-  "versionCode": 2068,
-  "versionName": "1.12.15",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.15-2068/ElHabeda-1.12.15-2068.apk",
-  "sha256": "8c63239a86593d01c4773adb9bd6bd37e5eaf61df814b71f359b8417f97d1262",
+  "versionCode": 2069,
+  "versionName": "1.12.16",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.16-2069/ElHabeda-1.12.16-2069.apk",
+  "sha256": "a4b2c6b696f6e005e3f1e45f16de937676cd5176f651b6a53960189d0db632cb",
   "changelog": [
-    "1.12.15+68 (تجريبية): شريط إعادة الاتصال بقى ياخد مكانه ومش بيغطي السؤال والعداد",
-    "كشف الاتصال الميت (أكتر من 40 ثانية صمت) وإعادة الاتصال بنفس المقعد",
-    "لو المقعد اتسلم لتليفون تاني الجهاز ده بيقف بدل ما يتخانق معاه"
+    "1.12.16+69 (تجريبية): رسالة الخطأ بقت بتظهر نصها الحقيقي من غير خط تحتها عشان نعرف سبب المشكلة"
   ]
 }
