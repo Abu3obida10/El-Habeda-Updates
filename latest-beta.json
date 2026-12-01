@@ -1,11 +1,11 @@
 {
-  "versionCode": 2065,
-  "versionName": "1.12.12",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.12-2065/ElHabeda-1.12.12-2065.apk",
-  "sha256": "f13a8df6a971e8af04d054f9bbfa487f0670d8917c295ae4a4cc9b917a232089",
+  "versionCode": 2066,
+  "versionName": "1.12.13",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.13-2066/ElHabeda-1.12.13-2066.apk",
+  "sha256": "103c2e3ca05d96a3492fad761f4ae402b99c05715deda628a519e213744cefc5",
   "changelog": [
-    "1.12.12+65 (تجريبية): شاشة الغرفة بتتحدث أقل فتبقى أخف على الموبايلات الضعيفة",
-    "لو شاشة الغرفة فشلت في الرسم بتظهر رسالة وزر جرب تاني بدل الشاشة الفاضية",
-    "خدها كمضيف تلقائي"
+    "1.12.13+66 (تجريبية): سطر صغير تحت شاشة الغرفة فيه رقم النسخة والمرحلة",
+    "لو اللعبة وقفت بعد ظهور الإجابة بتطلب تحديث تلقائي من المضيف",
+    "شاشة الغرفة أخف وفيها رسالة بدل الشاشة الفاضية"
   ]
 }
