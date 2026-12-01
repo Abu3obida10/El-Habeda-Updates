@@ -1,9 +1,9 @@
 {
-  "versionCode": 2055,
-  "versionName": "1.12.2",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.2-2055/ElHabeda-1.12.2-2055.apk",
-  "sha256": "08907fe28e475c7f02950739a27dcbec1b93eb19ce6cf0eed14624a10cba53ea",
+  "versionCode": 2056,
+  "versionName": "1.12.3",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.3-2056/ElHabeda-1.12.3-2056.apk",
+  "sha256": "859f05f0ed1d78ac39004dfab687f9c89bc80a98d5572620749ddca4daee4618",
   "changelog": [
-    "0024 speed scoring (hundredths) + PATCH /saved; 1.12.2+55"
+    "1.12.3+56: room redesign (0025/0026), setup screen fix, screen stays on in game, portrait by default, acting card fixes, free-licence photos"
   ]
 }
