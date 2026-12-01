@@ -1,12 +1,11 @@
 {
-  "versionCode": 2063,
-  "versionName": "1.12.10",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.10-2063/ElHabeda-1.12.10-2063.apk",
-  "sha256": "4a4b2bb069f3add11ce97dab2e45a4418a0cddd4eb2d719b1ff06baec24a91f2",
+  "versionCode": 2064,
+  "versionName": "1.12.11",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.11-2064/ElHabeda-1.12.11-2064.apk",
+  "sha256": "28f3ecaf6342330a96758a1166b2d929bfa109f88f3297815788353817b246aa",
   "changelog": [
-    "1.12.10+63 (تجريبية): زر «خدها كمضيف» لصاحب الغرفة المحفوظة",
-    "خلفيات جديدة وأيقونة جديدة",
-    "قناة النسخ التجريبية والتحكم عن بعد",
-    "الرجوع للعبة اللي كنت فيها: التوصيل وأفضل 10 وكلمة السر والمشنوق"
+    "1.12.11+64 (تجريبية): شاشة الغرفة الفاضية بقت بتظهر رسالة وزر جرب تاني",
+    "خدها كمضيف بتتعمل لوحدها لو الغرفة مقفولة",
+    "سطر صغير تحت الشاشة بيقول حالة الغرفة"
   ]
 }
