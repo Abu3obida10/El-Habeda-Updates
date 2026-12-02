@@ -1,9 +1,9 @@
 {
-  "versionCode": 2091,
-  "versionName": "1.12.38",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.38-2091/ElHabeda-1.12.38-2091.apk",
-  "sha256": "60aeb3ecf797c93c347c31f73ddacf8caabfef757bb05cdcefafdd1bec522523",
+  "versionCode": 2092,
+  "versionName": "1.12.39",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.39-2092/ElHabeda-1.12.39-2092.apk",
+  "sha256": "c5272806f743d76d59c7699951e8d98f4622808b03d89322a700e64a0fd4102a",
   "changelog": [
-    "تحديث مهم إجباري\nنطق الأسماء بقى أوضح (عبدالله، سلوم، مختار، ابن باز وأسماء كتير تانية)\nكروت التمثيل أصغر وأكتر في الشاشة، والشريط اللي تحت مش بيغطي البطاقات\nمؤقت التمثيل تحت البطاقة، وصفحة التحديث فيها لاحقاً وتحديث الآن"
+    "تحديث مهم إجباري\nإصلاح خروج اللعبة ورجوعها لوحدها في نص الجولة\nلعبة جديدة: سباركل برو (اكتب إجابتك وراهن من 1 لـ 10)\nنطق الأسماء أوضح، وكروت التمثيل أصغر"
   ]
 }
