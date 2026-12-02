@@ -1,10 +1,10 @@
 {
-  "versionCode": 2078,
-  "versionName": "1.12.25",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.25-2078/ElHabeda-1.12.25-2078.apk",
-  "sha256": "e7440d0094e8c055bdea3f5b926473e934e3519cf94ede5397d378bef80b98af",
+  "versionCode": 2079,
+  "versionName": "1.12.26",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.26-2079/ElHabeda-1.12.26-2079.apk",
+  "sha256": "c1e8e8f7ec1570b09bba0489377fc4c08d69b0816bf5059f07e3b44e1da70339",
   "changelog": [
-    "1.12.25+78 (تجريبية): زرار إضافة ثابت فوق نافذة اللعبة ما بيختفيش مع التمرير",
-    "اللعبة اللي اتضافت بتنزل تحت القائمة وعليها خط، ومش بتتختار تاني إلا لو اتشالت من الجولات"
+    "1.12.26+79 (تجريبية): إصلاح الغرفة الصوتية: المكالمة بتتوصل أسرع، والصوت بيطلع من السماعة الخارجية",
+    "المايك بيتفتح أول ما تدخل المكالمة وتقدر تقفله"
   ]
 }
