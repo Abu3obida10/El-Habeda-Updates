@@ -1,9 +1,9 @@
 {
-  "versionCode": 2093,
-  "versionName": "1.12.40",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.40-2093/ElHabeda-1.12.40-2093.apk",
-  "sha256": "ff55eb23baded16efbf1df7a4ea73fb5414bd8c59ccbcfd0c87d54c45c99220d",
+  "versionCode": 2096,
+  "versionName": "1.12.43",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.43-2096/ElHabeda-1.12.43-2096.apk",
+  "sha256": "eb23d53db6e76365ea25a8153fca2c781df520e79aec91fdcbd124003d4ca799",
   "changelog": [
-    "تحديث مهم إجباري\nإصلاح خروج اللعبة ورجوعها لوحدها في نص الجولة\nلعبة جديدة: سباركل برو (اكتب إجابتك وراهن من 1 لـ 10) وبقت ظاهرة في الشاشة الرئيسية\nنطق الأسماء أوضح، وكروت التمثيل أصغر"
+    "تحديث مهم إجباري\nخلفيتان جديدتان: أبيض وعاجي، والكلام واضح على كل الشاشات\nسباركل برو: تصويت على الإجابات القريبة، ردود فعل، العب تاني، صور في الأسئلة، و104 سؤال جاهز\nإصلاح خروج اللعبة ورجوعها لوحدها في نص الجولة"
   ]
 }
