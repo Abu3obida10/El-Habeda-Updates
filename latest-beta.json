@@ -1,9 +1,9 @@
 {
-  "versionCode": 2092,
-  "versionName": "1.12.39",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.39-2092/ElHabeda-1.12.39-2092.apk",
-  "sha256": "c5272806f743d76d59c7699951e8d98f4622808b03d89322a700e64a0fd4102a",
+  "versionCode": 2093,
+  "versionName": "1.12.40",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.40-2093/ElHabeda-1.12.40-2093.apk",
+  "sha256": "ff55eb23baded16efbf1df7a4ea73fb5414bd8c59ccbcfd0c87d54c45c99220d",
   "changelog": [
-    "تحديث مهم إجباري\nإصلاح خروج اللعبة ورجوعها لوحدها في نص الجولة\nلعبة جديدة: سباركل برو (اكتب إجابتك وراهن من 1 لـ 10)\nنطق الأسماء أوضح، وكروت التمثيل أصغر"
+    "تحديث مهم إجباري\nإصلاح خروج اللعبة ورجوعها لوحدها في نص الجولة\nلعبة جديدة: سباركل برو (اكتب إجابتك وراهن من 1 لـ 10) وبقت ظاهرة في الشاشة الرئيسية\nنطق الأسماء أوضح، وكروت التمثيل أصغر"
   ]
 }
