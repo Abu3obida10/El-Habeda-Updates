@@ -1,9 +1,10 @@
 {
-  "versionCode": 2093,
-  "versionName": "1.12.40",
+  "versionCode": 2099,
+  "versionName": "1.12.40-smoke",
   "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.40-2093/ElHabeda-1.12.40-2093.apk",
   "sha256": "ff55eb23baded16efbf1df7a4ea73fb5414bd8c59ccbcfd0c87d54c45c99220d",
+  "forceUpdate": true,
   "changelog": [
-    "تحديث مهم إجباري\nإصلاح خروج اللعبة ورجوعها لوحدها في نص الجولة\nلعبة جديدة: سباركل برو (اكتب إجابتك وراهن من 1 لـ 10) وبقت ظاهرة في الشاشة الرئيسية\nنطق الأسماء أوضح، وكروت التمثيل أصغر"
+    "اختبار تحديث: لا تضغط تحديث. ارجع للعبة بعد ما نرجع الفيد."
   ]
 }
