@@ -1,1 +1,11 @@
-{"enabled":true,"packs":{}}
+{
+  "enabled": true,
+  "packs": {
+    "religious_quiz.json": {
+      "version": 2,
+      "minApp": 0,
+      "url": "https://raw.githubusercontent.com/Abu3obida10/El-Habeda-Updates/main/content/religious_quiz.json",
+      "sha256": "b7995cc7798a063c2e2bc84834ba5198bb72ec11270ec15da5e29d8ab02f513d"
+    }
+  }
+}
