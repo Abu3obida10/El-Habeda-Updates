@@ -1,9 +1,9 @@
 {
- "versionCode": 2133,
+ "versionCode": 2134,
  "versionName": "1.12.80",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.80-2133/app-release.apk",
- "sha256": "24a28093bab14f4a97f4c18c7f2e216046367c16974c0a4815f2446307e18a22",
- "size": 74229554,
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.80-2134/app-release.apk",
+ "sha256": "134f233a497530ff058f0a044988c94991bbcbfa4070ae0e031bf4f596d6932f",
+ "size": 74594523,
  "changelog": [
   "أسماء اللاعبين: 1,935 لاعب ليهم اسم عربي وإنجليزي، منهم 6 لسه محتاجين تصحيح، و74 صف مش متأكدين منه فبيظهروا باسمهم القديم.",
   "المساعد جوه اللعبة: تسأله عن أي حاجة في اللعبة (القواعد، الأقسام، الإعدادات) وهو بيجاوب من قواعد اللعبة نفسها، ولو النت قطع بيرجع لجدول اللعبة المحلي بدل ما يعلّق."
