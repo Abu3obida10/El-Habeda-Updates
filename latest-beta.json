@@ -1,16 +1,18 @@
 {
- "versionCode": 2174,
- "versionName": "1.12.119",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.119-2174-test/habeda-2174-signed.apk",
- "sha256": "9c997b5334735f2d05d4caf434f7ee882a845c76557cc9eb5d3fbc1591992330",
- "size": 113508402,
+ "versionCode": 2181,
+ "versionName": "1.12.126",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.126-2181-test/habeda-2181-signed.apk",
+ "sha256": "c04ec9a2c49fdbd22ae7481eb35517708d2534278ff243a9bdb60cbc7807bc23",
+ "size": 123728721,
  "changelog": [
-  "أرقام بنك الأسئلة جوه قاعدة البيانات بقت من الجدول نفسه: 48,041 سؤال في 21 تصنيف",
-  "ست شاشات بقت تقرا إعداداتها من النسخة الدافية بدل استعلام بيعيش بعد قفل الشاشة: الأوسمة، حزم الأسئلة، سويتش الأسئلة الدينية، DLNA، العرض اللاسلكي، ثلاثين ثانية",
-  "ملاحظة شروط الكارت في شاشة القواعد بقت ظاهرة للاعب"
+  "البروفايل: المستوى في صف الشيبان مع تقدّمه، النقاط، والمركز «—» لو مش متصنّف، وكارت أرقام فيه الجولات وإجابات صح والسلسلة الحالية وأفضل سلسلة واللي لعبت معاهم، ومسجل من، وأقوى وأضعف فئة، والأوسمة المفتوحة، والعمر وتاريخ الميلاد",
+  "غلاف وحلقة دهبي حوالين الصورة، تابات الملف الشخصي والأوسمة، وزرار «معاينة كما يشوفها الآخرين»",
+  "حسابات الشخص: واتساب وفيسبوك وتليجرام وإنستجرام وإكس — كل واحدة تظهر بس لو حطيتها، والدوسة تفتح حسابك",
+  "الغرف الفاضية بقى ليها حالة وزرار «اعمل غرفة»",
+  "المساعد بقى على السيرفر الحي"
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.119-2174-test/patch-2173-2174.hpatch",
- "patchFrom": 2173,
- "patchSize": 16554613,
- "patchSha256": "c509cee3e31b425f57ab82108df3718f4e06601d2948639aed08be3bb7b94141"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.126-2181-test/patch-2180-2181.hpatch",
+ "patchFrom": 2180,
+ "patchSize": 6231674,
+ "patchSha256": "12c6baf5c5beaeb0fcbf4fc493335d2f3ad4cccfcd6d6f2c86ee909f4c0769bf"
 }
