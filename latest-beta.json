@@ -1,18 +1,16 @@
 {
- "versionCode": 2173,
- "versionName": "1.12.118",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.118-2173-test/habeda-2173-signed.apk",
- "sha256": "715b032454edeea39fcdf0891f436bd43ea93ee008fa07b8044372c2baffd299",
- "size": 113545266,
+ "versionCode": 2174,
+ "versionName": "1.12.119",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.119-2174-test/habeda-2174-signed.apk",
+ "sha256": "9c997b5334735f2d05d4caf434f7ee882a845c76557cc9eb5d3fbc1591992330",
+ "size": 113508402,
  "changelog": [
-  "مؤقت السؤال في الغرفة: المضيف بيختار ٦٠ أو ١٢٠ ثانية كمان، وكل الأجهزة بتمشي على نفس الوقت",
-  "كلمة سر الغرفة: المضيف يحطها، واللاعب يكتبها في شاشة الدخول، والغرفة المرفوضة بتقول «الغرفة عليها كلمة سر»",
-  "شاشة نتائج الجلسات: تست بيغطي العرض والمسح",
-  "إصلاح تسريب: شاشة الغرفة بقت تقرا إعداداتها من النسخة الدافية بدل استعلام بيعيش بعد قفل الشاشة",
-  "شريحة وقت الجولة: حبر أفتح للنص الصغير (5.58:1 بدل 4.10:1)"
+  "أرقام بنك الأسئلة جوه قاعدة البيانات بقت من الجدول نفسه: 48,041 سؤال في 21 تصنيف",
+  "ست شاشات بقت تقرا إعداداتها من النسخة الدافية بدل استعلام بيعيش بعد قفل الشاشة: الأوسمة، حزم الأسئلة، سويتش الأسئلة الدينية، DLNA، العرض اللاسلكي، ثلاثين ثانية",
+  "ملاحظة شروط الكارت في شاشة القواعد بقت ظاهرة للاعب"
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.118-2173-test/patch-2172-2173.hpatch",
- "patchFrom": 2172,
- "patchSize": 6536460,
- "patchSha256": "953d6d4b686fcb050310f12ae4869709144258e09e43f782511ada07025f01c0"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.119-2174-test/patch-2173-2174.hpatch",
+ "patchFrom": 2173,
+ "patchSize": 16554613,
+ "patchSha256": "c509cee3e31b425f57ab82108df3718f4e06601d2948639aed08be3bb7b94141"
 }
