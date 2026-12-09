@@ -1,17 +1,16 @@
 {
- "versionCode": 2163,
- "versionName": "1.12.109",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.109-2163/app-release.apk",
- "sha256": "06610320b31f67826f0c5a88fe8d3f73230c3f752e870d8e3c81dbb660a52876",
- "size": 83755762,
+ "versionCode": 2172,
+ "versionName": "1.12.117",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.117-2172-test/habeda-2172-signed.apk",
+ "sha256": "1f3a0a21cde5634e2593482296379a1f808fde661fd7d6f98c3f6e91c73c74f4",
+ "size": 113008690,
  "changelog": [
-  "المزاد على شاشة التلفزيون: البند فوق كبير، وأعلى مزايدة واسم صاحبها، والعداد تحته، والقيمة لما يتكشف.",
-  "مقاس شاشة العرض بقى إعداد: صغير / وسط / كبير، والافتراضي كبير، والأرقام على الشاشة عربية.",
-  "الصوت المصري للأسئلة في الغرف: اختياري بمفتاح وكتم، والسؤال والاختيارات بس، ومفيش أي محتوى ديني بيتنطق.",
-  "أسماء اللاعبين بالعربي والإنجليزي متطابقة مع الروستر، ومعاها حارس بيمنع أي اختلاف."
+  "البنك: ٢٢ إجابة جنسية اتصلحت على مصدرين متفقين، و٨١ سؤال مركز خرج من التداول بدل ما تتغيّر إجابته بالغلط.",
+  "داتابيز البنك إصدار ١٨، والترقية بتحافظ على الأسئلة اللي اتسألت قبل كده.",
+  "زرار «ابدأ» بقى مقروء في كل الثيمات: التباين ٦.٥:١ بعد ما كان ١.٢٤:١."
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.109-2163/patch-2162-2163.hpatch",
- "patchFrom": 2162,
- "patchSize": 5460314,
- "patchSha256": "eff3261a1fac3bb07d1076db18d84937e690d17be6ee5b03c576f4942d943719"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.117-2172-test/patch-2159-2172.hpatch",
+ "patchFrom": 2159,
+ "patchSize": 91492540,
+ "patchSha256": "6116b2d6e9c14ef46bba99344daa42f0cf48f8a2ba7c85f733dfcfaa842c1cc7"
 }
