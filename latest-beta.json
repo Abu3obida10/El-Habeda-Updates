@@ -1,18 +1,16 @@
 {
- "versionCode": 2183,
- "versionName": "1.12.128",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.128-2183-test/habeda-2183-signed.apk",
- "sha256": "9241c4cd4bd37faf10164afd748411114155d22e99c0ddec644152e9432eeec5",
+ "versionCode": 2184,
+ "versionName": "1.12.129",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.129-2184-test/habeda-2184-signed.apk",
+ "sha256": "50a05dfbe66e0ebcc8ffbee1e1303d44cd4ea231a009a2d0081ccb5f95470ac6",
  "size": 123478865,
  "changelog": [
-  "الرئيسية: المساحة الفاضية تحت شريط التنقل اتشالت، والشريط بقى آخر حاجة في الشاشة، وزرار المساعد واقف فوقه مش عايم في فراغ",
-  "صفحة «الكل»: الهيدر بقى تحت شريط الحالة، والكارت اللي فوق ظاهر كامل، وأسماء تحت أيقونات الأقسام",
-  "صفحة «الكل»: ٣ أعمدة بالظبط من غير عمود مقطوع، وزرار المساعد مش مغطي آخر صف",
-  "تخطيط p: آخر عنصر بيسيب ٥ بكسل فوق زرار المساعد",
-  "بيلد التست بيقرا فيد التست (latest-beta.json) من أول تشغيل، واختيارك انت اللي بيكسب لو قلبت المفتاح"
+  "الثيمين «أرفف» و«لوحة» اتشالوا: المظهر بقى ٦ مظاهر، واللي كان مختار واحد منهم بيرجع لسهرة تلقائي",
+  "إعداد مباراة: الهيدر بقى بيختفي لما تنزل في الصفحة ويرجع لما تطلع، في حيزه المحفوظ، فالمحتوى ما بيقفزش وما بيتغطاش",
+  "إعداد مباراة: الهيدر بيكبر مع حجم الخط من غير ما يتقص، والخطوة اللي بعدها والرجوع مكانهم"
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.128-2183-test/patch-2182-2183.hpatch",
- "patchFrom": 2182,
- "patchSize": 6235097,
- "patchSha256": "f9f516fb1ae8da1fd169e6d35b25efbd500991e21e69c676ecbb82b511d2d869"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.129-2184-test/patch-2183-2184.hpatch",
+ "patchFrom": 2183,
+ "patchSize": 6302510,
+ "patchSha256": "52de04d9d5dbf4b0ca93283679a5414170afeb4c2fe9f11ec3a95969b5c62eab"
 }
