@@ -1,15 +1,17 @@
 {
- "versionCode": 2186,
- "versionName": "1.12.131",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.131-2186-test/habeda-2186-signed.apk",
- "sha256": "b2f40eea1daaf975dea1593b51b4c1f6a67914fb7f977a0813d7e5e0c062294d",
+ "versionCode": 2187,
+ "versionName": "1.12.132",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.132-2187-test/habeda-2187-signed.apk",
+ "sha256": "3f6084dc68c977afe6d8b23fca9c761bd42651fdac938ea110c6bc3033b93aff",
  "size": 123347793,
  "changelog": [
-  "شات الغرفة بقى في الهيدر بدل ما يبقى زرار عائم فوق المحتوى، وبنفس العدّاد",
-  "قايمة الغرف بتروح لسيرفر الغرف الاحتياطي لو الأساسي مش راد، وبتقول إنها على الاحتياطي"
+  "أيقونة الحفظ بقت علامة مليانة بدل الشكل اللي كان بيقرا حرفين، في كل شاشات الحفظ",
+  "بار التصنيفات المحفوظة على 320 مع خط كبير: العنوان فوق وشيب الحفظ تحته، مفيش تراكب",
+  "كارت البروفايل: الصورة والاسم جانب بعض، ومفيش شريط فاضي فوقهم",
+  "«توهج الحركات» في التطبيق: التلات خيارات كاملة على الضيق"
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.131-2186-test/patch-2185-2186.hpatch",
- "patchFrom": 2185,
- "patchSize": 6177313,
- "patchSha256": "2b732121936f2389a9f8a81249d371b6f93cea79ad744f90f133494fc1998b87"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.132-2187-test/patch-2186-2187.hpatch",
+ "patchFrom": 2186,
+ "patchSize": 6185438,
+ "patchSha256": "d54254a1f5f7e8acd79bcf737d3ab1ae147ea5a04ba7cb8e86898aa0a57f7971"
 }
