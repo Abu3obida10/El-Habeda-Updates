@@ -1,15 +1,15 @@
 {
-  "versionCode": 2203,
-  "versionName": "1.12.148",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.148-2203-test/habeda-2203-signed.apk",
-  "sha256": "261c88c307b2733affa2338c37dc3631f7eba7ea5813b9973a8caaddf18ee2b6",
+  "versionCode": 2204,
+  "versionName": "1.12.149",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.149-2204-test/habeda-2204-signed.apk",
+  "sha256": "5e84ad78cdcf360a785b408b79b1e2a97719758a5d4a10cf605539b5c46fd05b",
   "size": 108696069,
   "changelog": [
-    "كارت التسليم بقى هو اللي بيظهر للنائب لما المضيف يخرج، وفيه زرار خد الغرفة",
-    "الزرار بعرض الكارت كامل: مفيش نص بيطلع بره حدوده على خط 1.6"
+    "كروت الهوم بقت على قد الأيقونة والاسم بدل 140×خط النص: الفراغ الميت جوه الكارت اختفى تقريبًا",
+    "بيبان صف كروت زيادة على الشاشة، ومفيش اسم بيتقص على خط 1.6"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.148-2203-test/patch-2202-2203.hpatch",
-  "patchFrom": 2202,
-  "patchSize": 6314088,
-  "patchSha256": "e241dd0ca7cb518ce2a9d14aadf6c24f10648eb312be1dcad61a66b44d8ecb31"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.149-2204-test/patch-2203-2204.hpatch",
+  "patchFrom": 2203,
+  "patchSize": 6313854,
+  "patchSha256": "c55026c810d8922b260f1a7098486fbd84982e3b8f31b45ea42e15badaef3939"
 }
