@@ -1,17 +1,18 @@
 {
- "versionCode": 2193,
- "versionName": "1.12.138",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.138-2193-test/habeda-2193-signed.apk",
- "sha256": "e7e0ae085b9d2d1e5f72de7e924418c07b0fc44f0a618211fa6014514a422547",
- "size": 123351889,
+ "versionCode": 2194,
+ "versionName": "1.12.139",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.139-2194-test/habeda-2194-signed.apk",
+ "sha256": "c66a301917022ce50976b79cca3c84131db9ede468c28df0b41fcf2573b8d2b8",
+ "size": 123482961,
  "changelog": [
-  "الدوسة على إشعار الغرفة: مهلة 8 ثواني وبعدها الفورم بيرجع برسالة واضحة",
-  "أسئلة البنك الديني المضمّن بقت جوّه فلتر المستويات بدل ما كانت بتغيب",
-  "تصحيح «أظهر الإجابة» و«الباقين» و«أقرأ الفيد»",
-  "سويتش السؤال الصعب في اللوبي بيقرا الحفظ الدافئ بدل قراءة متأخرة"
+  "شاشة الترتيب والتلاتة الأوائل: أرقام واسم و@اليوزر ونقاط، واللاعب نفسه في كارت تحتها",
+  "قايمة الأندية بقت ١٠٠ نادي بأولوية متوزعة على المجموعات (أوروبا/عربي/مصري/أمريكا الجنوبية)",
+  "شكل الشاشات: سطر جديد في الإعدادات يختار مسطّح أو كروت أو مربعات، وبيتخزن على الجهاز",
+  "شاشة الملف الشخصي بقت بترسم بالشكل المختار، والمستوى بقى سطر جوه بلوك الموسم",
+  "«الجديد» بقى شاشة كاملة بدل بوكس نص، وبيظهر مرة واحدة بعد كل تحديث"
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.138-2193-test/patch-2192-2193.hpatch",
- "patchFrom": 2192,
- "patchSize": 6196523,
- "patchSha256": "131be2da4ad0702f8d4446ebd735fc9f9765c32c8687d91d1ffed29fb5781dfc"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.139-2194-test/patch-2193-2194.hpatch",
+ "patchFrom": 2193,
+ "patchSize": 6552175,
+ "patchSha256": "265b723ccc1838ab824f74b87a294f326848cfc9c7ebd857fa66dd8acd558f95"
 }
