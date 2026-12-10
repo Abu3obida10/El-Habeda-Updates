@@ -1,18 +1,17 @@
 {
-  "versionCode": 2198,
-  "versionName": "1.12.143",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.143-2198-test/habeda-2198-signed.apk",
-  "sha256": "44da234a429faffbd30772a58e080820930e792f9ed6eaf519350bf57a931ccd",
-  "size": 123454289,
+  "versionCode": 2199,
+  "versionName": "1.12.144",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.144-2199-test/habeda-2199-signed.apk",
+  "sha256": "bc980a9bc940dbcc801750c2b01118dc11d2d753a00551c86fb5f10d39e14fd2",
+  "size": 117502801,
   "changelog": [
-    "كلمة سر الغرفة بتشتغل من ناحية المضيف كمان (R2)",
-    "خطوة المراجعة بتبدأ باللعب السريع",
-    "فتح أي خطوة بيبدأ من أولها",
-    "شيل شريط الذيل في الهوم",
-    "قصّ سطر الهيدر في نتفليكس على خط ١٫٦"
+    "صور اللاعبين بقت أصغر (٤٫٣ ميجا أقل)",
+    "صور التمثيل بقت أصغر",
+    "شعار المعدن بقى webp",
+    "الحجم الكلي نزل ٥٫٧ ميجا"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.143-2198-test/patch-2197-2198.hpatch",
-  "patchFrom": 2197,
-  "patchSize": 6243062,
-  "patchSha256": "3fcd512eb909753226e8812645434d02c3b8ecdee6434f0eb6c364f90313ec65"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.144-2199-test/patch-2198-2199.hpatch",
+  "patchFrom": 2198,
+  "patchSize": 12590676,
+  "patchSha256": "0bc6222a1101a7e65ea131e04596c8865c59580d3134c7ae73debc72ce3c0aea"
 }
