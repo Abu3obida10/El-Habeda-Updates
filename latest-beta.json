@@ -1,16 +1,1 @@
-{
-  "versionCode": 2188,
-  "versionName": "1.12.133",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.133-2188-test/habeda-2188-signed.apk",
-  "sha256": "4a3e31672677bddbb4a67047f1fba4d49e558055a25609ca3d6db35bbd0d7c98",
-  "size": 123347793,
-  "changelog": [
-    "شريط الصفحة الموحّد في «حسابي» و«إعدادات الغرفة» و«حزم الأسئلة» و«الترتيب»: العنوان وسهم الرجوع في صف واحد فوق الصفحة، والمحتوى بيتقطع عند حده ومش بيعدي تحته",
-    "الشريط بيتقفل مع السكرول ويرجّع مساحته للصفحة، زي شاشة البداية",
-    "«حزم الأسئلة» و«الترتيب» بقوا على نفس الشريط بدل البار القديم"
-  ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.133-2188-test/patch-2187-2188.hpatch",
-  "patchFrom": 2187,
-  "patchSize": 6258637,
-  "patchSha256": "34994afb9fcdb8947b473fecd75de282af3ba2121a5ac80eb8d50fc01f4982e8"
-}
+{"versionCode": 2189, "versionName": "1.12.134", "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.134-2189-test/habeda-2189-signed.apk", "sha256": "ba47643e27a21bd6e0e5b764769f710b62c093db3e14d20d25b456571b683986", "size": 123347793, "changelog": ["شريط الصفحة الموحّد على كل الشاشات الباقية: شاشة العرض، إدارة المحتوى، الإنجازات، الشارات، مراجعة الأصوات، اختيار الوضع، اختيار اللعبة، خمّن مين قال، صوتيات اللاعبين، الحقوق، صور المشاهير، والتحدي المختلط", "الشريط بيتقفل مع السكرول ويرجّع مساحته للصفحة", "إصلاحات 320 مع خط 1.6: الأرقام مش بتتقسم، عنوان الصوت مش بيتقص، شيب الحالة تحت العنوان، مفاتيح المراجعة بتلتف، وعنوان الشبكة في شاشة العرض سطر واحد"], "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.134-2189-test/patch-2188-2189.hpatch", "patchFrom": 2188, "patchSize": 6265912, "patchSha256": "8d11511906726197bd2446f4859e7e4d6d88532efb35f60dbfd758f00e5e5c32"}
