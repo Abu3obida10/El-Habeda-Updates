@@ -1,1 +1,18 @@
-{"versionCode": 2191, "versionName": "1.12.136", "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.136-2191-test/habeda-2191-signed.apk", "sha256": "68827cdf147bcfa6e9fb55329c8f657f87800595f505bbb9ff558593061ed920", "size": 123351889, "changelog": ["الشكل n: العلم جانب العنوان", "الشكل a: لافتات الشريط كاملة على 320", "الشكل b: الشريحة اللي بره الحد مش بتترسم على 320"], "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.136-2191-test/patch-2190-2191.hpatch", "patchFrom": 2190, "patchSize": 6267401, "patchSha256": "be61e27a56cc98868377a90220bf307209b81316864ce52a7c0f53fcfc3a47a8"}
+{
+ "versionCode": 2192,
+ "versionName": "1.12.137",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.137-2192-test/habeda-2192-signed.apk",
+ "sha256": "c3a7462a63fd1e0ac88203d6a7a9c30339516fce66ea2b91fe868c233ff07430",
+ "size": 123351889,
+ "changelog": [
+  "الشكل d: أسماء الكروت بقت بحبر الكارت ومقروءة",
+  "الشكل d على 320: مربعات أوضح بدل أربع مربعات مقصوصة",
+  "سطر شاشة التمثيل بيقرأ الحفظ الدافئ",
+  "العربي في التولتيبس والملفات بقى مترجم",
+  "لابل الشيب المختار بقى مقروء في اللوكين"
+ ],
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.137-2192-test/patch-2191-2192.hpatch",
+ "patchFrom": 2191,
+ "patchSize": 6267757,
+ "patchSha256": "938b1f3d51530987b0fefb84479c6fdbe6e45c41431b90a8771951dd19d47c6e"
+}
