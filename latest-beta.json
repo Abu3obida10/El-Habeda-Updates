@@ -1,16 +1,17 @@
 {
- "versionCode": 2184,
- "versionName": "1.12.129",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.129-2184-test/habeda-2184-signed.apk",
- "sha256": "50a05dfbe66e0ebcc8ffbee1e1303d44cd4ea231a009a2d0081ccb5f95470ac6",
- "size": 123478865,
+ "versionCode": 2185,
+ "versionName": "1.12.130",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.130-2185-test/habeda-2185-signed.apk",
+ "sha256": "1f329c9ec9ce1da9502ead20dd6ffb0aef8670b37b5d63aaac6e56ed824cf5fb",
+ "size": 123347793,
  "changelog": [
-  "الثيمين «أرفف» و«لوحة» اتشالوا: المظهر بقى ٦ مظاهر، واللي كان مختار واحد منهم بيرجع لسهرة تلقائي",
-  "إعداد مباراة: الهيدر بقى بيختفي لما تنزل في الصفحة ويرجع لما تطلع، في حيزه المحفوظ، فالمحتوى ما بيقفزش وما بيتغطاش",
-  "إعداد مباراة: الهيدر بيكبر مع حجم الخط من غير ما يتقص، والخطوة اللي بعدها والرجوع مكانهم"
+  "المساعد اتشال من التطبيق",
+  "الكويز بيتأكد من عدد الأسئلة الحقيقي في بنك الأصول قبل ما يبدأ",
+  "الغرف الفاضية أو اللي محدش سمع منها بتختفي من القايمة، والحالة الفاضية فيها زرار «اعمل غرفة»",
+  "هيدر الغرفة بقى بند حقيقي في الصفحة: بيقفل على إعداد مباراة والهوم والغرفة ويرجع في حيزه"
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.129-2184-test/patch-2183-2184.hpatch",
- "patchFrom": 2183,
- "patchSize": 6302510,
- "patchSha256": "52de04d9d5dbf4b0ca93283679a5414170afeb4c2fe9f11ec3a95969b5c62eab"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.130-2185-test/patch-2184-2185.hpatch",
+ "patchFrom": 2184,
+ "patchSize": 6256133,
+ "patchSha256": "228f52aa0c6f9d9781f741f22eb63d85d36e9a3b6a0a44e47ee512b51c70c83a"
 }
