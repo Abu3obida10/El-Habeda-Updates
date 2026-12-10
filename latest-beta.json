@@ -1,18 +1,17 @@
 {
- "versionCode": 2192,
- "versionName": "1.12.137",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.137-2192-test/habeda-2192-signed.apk",
- "sha256": "c3a7462a63fd1e0ac88203d6a7a9c30339516fce66ea2b91fe868c233ff07430",
+ "versionCode": 2193,
+ "versionName": "1.12.138",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.138-2193-test/habeda-2193-signed.apk",
+ "sha256": "e7e0ae085b9d2d1e5f72de7e924418c07b0fc44f0a618211fa6014514a422547",
  "size": 123351889,
  "changelog": [
-  "الشكل d: أسماء الكروت بقت بحبر الكارت ومقروءة",
-  "الشكل d على 320: مربعات أوضح بدل أربع مربعات مقصوصة",
-  "سطر شاشة التمثيل بيقرأ الحفظ الدافئ",
-  "العربي في التولتيبس والملفات بقى مترجم",
-  "لابل الشيب المختار بقى مقروء في اللوكين"
+  "الدوسة على إشعار الغرفة: مهلة 8 ثواني وبعدها الفورم بيرجع برسالة واضحة",
+  "أسئلة البنك الديني المضمّن بقت جوّه فلتر المستويات بدل ما كانت بتغيب",
+  "تصحيح «أظهر الإجابة» و«الباقين» و«أقرأ الفيد»",
+  "سويتش السؤال الصعب في اللوبي بيقرا الحفظ الدافئ بدل قراءة متأخرة"
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.137-2192-test/patch-2191-2192.hpatch",
- "patchFrom": 2191,
- "patchSize": 6267757,
- "patchSha256": "938b1f3d51530987b0fefb84479c6fdbe6e45c41431b90a8771951dd19d47c6e"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.138-2193-test/patch-2192-2193.hpatch",
+ "patchFrom": 2192,
+ "patchSize": 6196523,
+ "patchSha256": "131be2da4ad0702f8d4446ebd735fc9f9765c32c8687d91d1ffed29fb5781dfc"
 }
