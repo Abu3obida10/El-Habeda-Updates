@@ -1,16 +1,16 @@
 {
-  "versionCode": 2201,
-  "versionName": "1.12.146",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.146-2201-test/habeda-2201-signed.apk",
-  "sha256": "52404dbec62f8cc5b9b9ce38def1b69ffe5a717df2d2a81b2d9e8bb86799bb95",
+  "versionCode": 2202,
+  "versionName": "1.12.147",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.147-2202-test/habeda-2202-signed.apk",
+  "sha256": "366beedf93b019841547e38f8abd72b3a655a26813892a3ef69c4333073d6b69",
   "size": 108696069,
   "changelog": [
     "تسليم الغرفة بقى فوري: الريلّي بيرقّي النائب المسمّى في 50 مللي ثانية (كان بيستنى ساعة)",
-    "التطبيق بيسمع رد الريلّي على التسليم (تم / مش قادر) بدل ما يستنى 6 ثواني",
+    "لو الريلّي رفض الكرسي، الزرار بيتشال والكارت يقول اللي بيحصل فعلًا",
     "الاحتياطي لو المضيف خرج من غير تسليم: 10 دقايق بدل ساعة"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.146-2201-test/patch-2200-2201.hpatch",
-  "patchFrom": 2200,
-  "patchSize": 6241329,
-  "patchSha256": "c7c14405775ee516ed04d0490e27ff47e949dc4bd70d713bd6219488504c8cf7"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.147-2202-test/patch-2201-2202.hpatch",
+  "patchFrom": 2201,
+  "patchSize": 6241382,
+  "patchSha256": "56cea717b24875973d8f49eb7726f1bdc2c5a33594604b52600a27e6dcc183fa"
 }
