@@ -1,19 +1,17 @@
 {
-  "versionCode": 2205,
-  "versionName": "1.12.150",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.150-2205-test/habeda-2205-signed.apk",
-  "sha256": "ea2b13ec647be6ffc04ffd2c14fa48f12c80e788a8fbb9bc3b3279840b78f9ed",
+  "versionCode": 2206,
+  "versionName": "1.12.151",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.151-2206-test/habeda-2206-signed.apk",
+  "sha256": "39be71305a497714ea8081147a54ccdda5ae0dc648565fa2a9913237b1d8dd2d",
   "size": 109052421,
   "changelog": [
-    "التمثيل: صور الممثلين والمطربين والمشايخ جوّه الكروت، البانل السفلي تحت الشبكة، والكلام على سطر كامل",
-    "الصوت الترحيبي بيشتغل كل فتحة، والسويتش في الإعدادات بيقفله",
-    "«حسابي»: الشريط السفلي بقى بار مثبت، والبل بعرض النص فمفيش حرف بيطلع برة الحد",
-    "الغرف: الهوست يفتح/يقفل المايك لأي لاعب، والكاتم بيبان على كل الأجهزة، والحد 5 متكلمين",
-    "بنك الأسئلة: منع الأسئلة الناقصة من اللعب وإخفاء سطر المصدر عن اللاعب",
-    "وهج الهوم على الثيمات الفاتحة بقى أهدى، وكروت الهوم على قد محتواها"
+    "التمثيل: الكارت اللي من غير صورة بقى كارت نص نضيف، فمفيش ديك بيختفي ولا كارت بيتشال",
+    "ديك «مشايخ - قدام» رجع للعب كامل (26 اسم)",
+    "أسماء الصور تحتها تدرّج أغمق وظل خفيف عشان تبان على أي صورة",
+    "تصحيح اسم: «طارق الدسوقي»"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.150-2205-test/patch-2204-2205.hpatch",
-  "patchFrom": 2204,
-  "patchSize": 11315424,
-  "patchSha256": "c75830c562589536048c1225ea42c0566137b67115a35cb31fd8acce8a99cb41"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.151-2206-test/patch-2205-2206.hpatch",
+  "patchFrom": 2205,
+  "patchSize": 6393973,
+  "patchSha256": "088fec8877bed0ee31d6a387ca75b3bed6c0e1b0217f5d7f823403be947e61bb"
 }
