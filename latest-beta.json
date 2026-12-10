@@ -1,17 +1,15 @@
 {
- "versionCode": 2185,
- "versionName": "1.12.130",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.130-2185-test/habeda-2185-signed.apk",
- "sha256": "1f329c9ec9ce1da9502ead20dd6ffb0aef8670b37b5d63aaac6e56ed824cf5fb",
+ "versionCode": 2186,
+ "versionName": "1.12.131",
+ "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.131-2186-test/habeda-2186-signed.apk",
+ "sha256": "b2f40eea1daaf975dea1593b51b4c1f6a67914fb7f977a0813d7e5e0c062294d",
  "size": 123347793,
  "changelog": [
-  "المساعد اتشال من التطبيق",
-  "الكويز بيتأكد من عدد الأسئلة الحقيقي في بنك الأصول قبل ما يبدأ",
-  "الغرف الفاضية أو اللي محدش سمع منها بتختفي من القايمة، والحالة الفاضية فيها زرار «اعمل غرفة»",
-  "هيدر الغرفة بقى بند حقيقي في الصفحة: بيقفل على إعداد مباراة والهوم والغرفة ويرجع في حيزه"
+  "شات الغرفة بقى في الهيدر بدل ما يبقى زرار عائم فوق المحتوى، وبنفس العدّاد",
+  "قايمة الغرف بتروح لسيرفر الغرف الاحتياطي لو الأساسي مش راد، وبتقول إنها على الاحتياطي"
  ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.130-2185-test/patch-2184-2185.hpatch",
- "patchFrom": 2184,
- "patchSize": 6256133,
- "patchSha256": "228f52aa0c6f9d9781f741f22eb63d85d36e9a3b6a0a44e47ee512b51c70c83a"
+ "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.131-2186-test/patch-2185-2186.hpatch",
+ "patchFrom": 2185,
+ "patchSize": 6177313,
+ "patchSha256": "2b732121936f2389a9f8a81249d371b6f93cea79ad744f90f133494fc1998b87"
 }
