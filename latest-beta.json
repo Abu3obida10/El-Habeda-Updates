@@ -12,5 +12,5 @@
   "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.145-2200-test/patch-2199-2200.hpatch",
   "patchFrom": 2199,
   "patchSize": 10724161,
-  "patchSha256": "$(sha256sum /downloads/b2200/patch-2199-2200.hpatch | cut -d' ' -f1)"
+  "patchSha256": "502b426cd4989c2886263128ea80c5da4433fba0641015f4cebf8e8733867601"
 }
