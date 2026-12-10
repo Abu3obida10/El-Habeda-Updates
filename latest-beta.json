@@ -1,14 +1,18 @@
 {
- "versionCode": 2197,
- "versionName": "1.12.142",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.142-2197-test/habeda-2197-signed.apk",
- "sha256": "160c8bb9658420ac4b11c50b553b72e2eb3183a69bd11ccccdd1b1867e4a897c",
- "size": 123454289,
- "changelog": [
-  "هوم «نتفليكس»: آخر الصفحة بقى نضيف — شيل شريط تدرّج ٧٦dp وحجز ٩٦dp كانوا بقايا زرار المساعد",
-  "هوم «نتفليكس»: «سجّل دخولك من حسابي» مابقاش يتقص على خط ١٫٦",
-  "إعداد مباراة: الخطوة الأولى داخلة كاملة على ٣٢٣×٦٩٨ خط ١٫٦ من غير سكرول ومفيش كارت بيتقص",
-  "إعداد مباراة: الهيدر اتقلّم على الخط الكبير، وتلميحات أسماء الفرق واللاعبين كاملة",
-  "شريط «التالي» صف في الصفحة وظاهر من أول لحظة، مش طبقة فوق المحتوى"
- ]
+  "versionCode": 2198,
+  "versionName": "1.12.143",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.143-2198-test/habeda-2198-signed.apk",
+  "sha256": "44da234a429faffbd30772a58e080820930e792f9ed6eaf519350bf57a931ccd",
+  "size": 123454289,
+  "changelog": [
+    "كلمة سر الغرفة بتشتغل من ناحية المضيف كمان (R2)",
+    "خطوة المراجعة بتبدأ باللعب السريع",
+    "فتح أي خطوة بيبدأ من أولها",
+    "شيل شريط الذيل في الهوم",
+    "قصّ سطر الهيدر في نتفليكس على خط ١٫٦"
+  ],
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.143-2198-test/patch-2197-2198.hpatch",
+  "patchFrom": 2197,
+  "patchSize": 6243062,
+  "patchSha256": "3fcd512eb909753226e8812645434d02c3b8ecdee6434f0eb6c364f90313ec65"
 }
