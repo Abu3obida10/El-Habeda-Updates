@@ -1,16 +1,16 @@
 {
-  "versionCode": 2200,
-  "versionName": "1.12.145",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.145-2200-test/habeda-2200-signed.apk",
-  "sha256": "756acc8abd983bd91a9cded07b6b5065ca1405a8fd8ead33ab528387255aecd3",
+  "versionCode": 2201,
+  "versionName": "1.12.146",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.146-2201-test/habeda-2201-signed.apk",
+  "sha256": "52404dbec62f8cc5b9b9ce38def1b69ffe5a717df2d2a81b2d9e8bb86799bb95",
   "size": 108696069,
   "changelog": [
-    "كاش الماتشات المدمج بقى أحدث ١٠٠٠ صف بدل ١٣٧ ألف (٦٫٤ ميجا أقل)",
-    "شعارات المعدن القديمة اتشالت من الـapk (٢٫٧ ميجا)",
-    "الحجم الكلي ١٠٣٫٦ ميجا بدل ١١٧٫٧"
+    "تسليم الغرفة بقى فوري: الريلّي بيرقّي النائب المسمّى في 50 مللي ثانية (كان بيستنى ساعة)",
+    "التطبيق بيسمع رد الريلّي على التسليم (تم / مش قادر) بدل ما يستنى 6 ثواني",
+    "الاحتياطي لو المضيف خرج من غير تسليم: 10 دقايق بدل ساعة"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.145-2200-test/patch-2199-2200.hpatch",
-  "patchFrom": 2199,
-  "patchSize": 10724161,
-  "patchSha256": "502b426cd4989c2886263128ea80c5da4433fba0641015f4cebf8e8733867601"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.146-2201-test/patch-2200-2201.hpatch",
+  "patchFrom": 2200,
+  "patchSize": 6241329,
+  "patchSha256": "c7c14405775ee516ed04d0490e27ff47e949dc4bd70d713bd6219488504c8cf7"
 }
