@@ -1,15 +1,19 @@
 {
-  "versionCode": 2204,
-  "versionName": "1.12.149",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.149-2204-test/habeda-2204-signed.apk",
-  "sha256": "5e84ad78cdcf360a785b408b79b1e2a97719758a5d4a10cf605539b5c46fd05b",
-  "size": 108696069,
+  "versionCode": 2205,
+  "versionName": "1.12.150",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.150-2205-test/habeda-2205-signed.apk",
+  "sha256": "ea2b13ec647be6ffc04ffd2c14fa48f12c80e788a8fbb9bc3b3279840b78f9ed",
+  "size": 109052421,
   "changelog": [
-    "كروت الهوم بقت على قد الأيقونة والاسم بدل 140×خط النص: الفراغ الميت جوه الكارت اختفى تقريبًا",
-    "بيبان صف كروت زيادة على الشاشة، ومفيش اسم بيتقص على خط 1.6"
+    "التمثيل: صور الممثلين والمطربين والمشايخ جوّه الكروت، البانل السفلي تحت الشبكة، والكلام على سطر كامل",
+    "الصوت الترحيبي بيشتغل كل فتحة، والسويتش في الإعدادات بيقفله",
+    "«حسابي»: الشريط السفلي بقى بار مثبت، والبل بعرض النص فمفيش حرف بيطلع برة الحد",
+    "الغرف: الهوست يفتح/يقفل المايك لأي لاعب، والكاتم بيبان على كل الأجهزة، والحد 5 متكلمين",
+    "بنك الأسئلة: منع الأسئلة الناقصة من اللعب وإخفاء سطر المصدر عن اللاعب",
+    "وهج الهوم على الثيمات الفاتحة بقى أهدى، وكروت الهوم على قد محتواها"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.149-2204-test/patch-2203-2204.hpatch",
-  "patchFrom": 2203,
-  "patchSize": 6313854,
-  "patchSha256": "c55026c810d8922b260f1a7098486fbd84982e3b8f31b45ea42e15badaef3939"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.150-2205-test/patch-2204-2205.hpatch",
+  "patchFrom": 2204,
+  "patchSize": 11315424,
+  "patchSha256": "c75830c562589536048c1225ea42c0566137b67115a35cb31fd8acce8a99cb41"
 }
