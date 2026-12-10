@@ -1,17 +1,16 @@
 {
-  "versionCode": 2199,
-  "versionName": "1.12.144",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.144-2199-test/habeda-2199-signed.apk",
-  "sha256": "bc980a9bc940dbcc801750c2b01118dc11d2d753a00551c86fb5f10d39e14fd2",
-  "size": 117502801,
+  "versionCode": 2200,
+  "versionName": "1.12.145",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.145-2200-test/habeda-2200-signed.apk",
+  "sha256": "756acc8abd983bd91a9cded07b6b5065ca1405a8fd8ead33ab528387255aecd3",
+  "size": 108696069,
   "changelog": [
-    "صور اللاعبين بقت أصغر (٤٫٣ ميجا أقل)",
-    "صور التمثيل بقت أصغر",
-    "شعار المعدن بقى webp",
-    "الحجم الكلي نزل ٥٫٧ ميجا"
+    "كاش الماتشات المدمج بقى أحدث ١٠٠٠ صف بدل ١٣٧ ألف (٦٫٤ ميجا أقل)",
+    "شعارات المعدن القديمة اتشالت من الـapk (٢٫٧ ميجا)",
+    "الحجم الكلي ١٠٣٫٦ ميجا بدل ١١٧٫٧"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.144-2199-test/patch-2198-2199.hpatch",
-  "patchFrom": 2198,
-  "patchSize": 12590676,
-  "patchSha256": "0bc6222a1101a7e65ea131e04596c8865c59580d3134c7ae73debc72ce3c0aea"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.145-2200-test/patch-2199-2200.hpatch",
+  "patchFrom": 2199,
+  "patchSize": 10724161,
+  "patchSha256": "$(sha256sum /downloads/b2200/patch-2199-2200.hpatch | cut -d' ' -f1)"
 }
