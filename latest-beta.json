@@ -1,17 +1,16 @@
 {
- "versionCode": 2187,
- "versionName": "1.12.132",
- "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.132-2187-test/habeda-2187-signed.apk",
- "sha256": "3f6084dc68c977afe6d8b23fca9c761bd42651fdac938ea110c6bc3033b93aff",
- "size": 123347793,
- "changelog": [
-  "أيقونة الحفظ بقت علامة مليانة بدل الشكل اللي كان بيقرا حرفين، في كل شاشات الحفظ",
-  "بار التصنيفات المحفوظة على 320 مع خط كبير: العنوان فوق وشيب الحفظ تحته، مفيش تراكب",
-  "كارت البروفايل: الصورة والاسم جانب بعض، ومفيش شريط فاضي فوقهم",
-  "«توهج الحركات» في التطبيق: التلات خيارات كاملة على الضيق"
- ],
- "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.132-2187-test/patch-2186-2187.hpatch",
- "patchFrom": 2186,
- "patchSize": 6185438,
- "patchSha256": "d54254a1f5f7e8acd79bcf737d3ab1ae147ea5a04ba7cb8e86898aa0a57f7971"
+  "versionCode": 2188,
+  "versionName": "1.12.133",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.133-2188-test/habeda-2188-signed.apk",
+  "sha256": "4a3e31672677bddbb4a67047f1fba4d49e558055a25609ca3d6db35bbd0d7c98",
+  "size": 123347793,
+  "changelog": [
+    "شريط الصفحة الموحّد في «حسابي» و«إعدادات الغرفة» و«حزم الأسئلة» و«الترتيب»: العنوان وسهم الرجوع في صف واحد فوق الصفحة، والمحتوى بيتقطع عند حده ومش بيعدي تحته",
+    "الشريط بيتقفل مع السكرول ويرجّع مساحته للصفحة، زي شاشة البداية",
+    "«حزم الأسئلة» و«الترتيب» بقوا على نفس الشريط بدل البار القديم"
+  ],
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/v1.12.133-2188-test/patch-2187-2188.hpatch",
+  "patchFrom": 2187,
+  "patchSize": 6258637,
+  "patchSha256": "34994afb9fcdb8947b473fecd75de282af3ba2121a5ac80eb8d50fc01f4982e8"
 }
