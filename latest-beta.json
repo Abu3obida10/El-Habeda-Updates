@@ -1,17 +1,17 @@
 {
-  "versionCode": 2230,
-  "versionName": "1.12.175",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2230/habeda-2230-signed.apk",
-  "sha256": "4d1dd8a997f277a4271ccaa52b296455987797b97930d6285b3e2f27110308f5",
+  "versionCode": 2231,
+  "versionName": "1.12.176",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2231/habeda-2231-signed.apk",
+  "sha256": "1fd9aa7905684cd768a3a9943b9eb7b3f58da61888dec5ad5c2b34a81d16940d",
   "size": 112193530,
   "changelog": [
-    "حسابي: «حفظ الروابط» بيحفظ كل حساب بيعرضه (إنستجرام وإكس كانوا بيوقفوا الحفظ كله)",
-    "تاب الأوسمة بيظهر بس لما يكون فيه أوسمة حقيقية",
-    "شاشة الحساب الميتة اتشالت",
-    "باقي اللي في 2229: الحالات وقايمة المشاهدين"
+    "العناوين والوصف في كروت الألعاب بقوا واضحين على البلاطة",
+    "أرقام إعداد سباركل برو بقت بأرقام اللعبة",
+    "إصلاح تسريب الكونترولرز في شاشات الدخول والغرفة والطلب",
+    "باقي اللي في 2230: الحالات وحفظ الروابط والأوسمة"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2230/patch-2229-2230.hpatch",
-  "patchFrom": 2229,
-  "patchSize": 6635570,
-  "patchSha256": "ee90d315b6f84746ce6ef58d1fd4fc5efe280a410cf7df3964113fd12ac5a7b8"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2231/patch-2230-2231.hpatch",
+  "patchFrom": 2230,
+  "patchSize": 6635894,
+  "patchSha256": "69e5e8cad28a459f7c8664a64517dadeb27f22be34b1c41a83ae63d76d0ba4eb"
 }
