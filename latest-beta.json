@@ -1,18 +1,17 @@
 {
-  "versionCode": 2229,
-  "versionName": "1.12.174",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2229/habeda-2229-signed.apk",
-  "sha256": "49112ad2dcc3523ae787ec7a3cd777adc57464d669dac6c9c46c4b1cc191f5bc",
+  "versionCode": 2230,
+  "versionName": "1.12.175",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2230/habeda-2230-signed.apk",
+  "sha256": "4d1dd8a997f277a4271ccaa52b296455987797b97930d6285b3e2f27110308f5",
   "size": 112193530,
   "changelog": [
-    "الحالات: انشر حالة نص أو صورة، شوف حالات اللي بتلعب معاهم، وعلّم اللي شفته",
-    "قايمة اللاعبين اللي لعبت معاهم محفوظة على جهازك (آخر ١٠٠)",
-    "عرض صورة الحالة الجاية من السيرفر",
-    "باقي اللي في 2228: إصلاح بورت الغرفة",
-    "قايمة المشاهدين بوقت كل واحد وبتتحدث كل ما تفتح"
+    "حسابي: «حفظ الروابط» بيحفظ كل حساب بيعرضه (إنستجرام وإكس كانوا بيوقفوا الحفظ كله)",
+    "تاب الأوسمة بيظهر بس لما يكون فيه أوسمة حقيقية",
+    "شاشة الحساب الميتة اتشالت",
+    "باقي اللي في 2229: الحالات وقايمة المشاهدين"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2229/patch-2228-2229.hpatch",
-  "patchFrom": 2228,
-  "patchSize": 6874012,
-  "patchSha256": "58b793f2a14618c6a72aafb891a87a9a1d5e086e7a8134695df99369c7f5a23c"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2230/patch-2229-2230.hpatch",
+  "patchFrom": 2229,
+  "patchSize": 6635570,
+  "patchSha256": "ee90d315b6f84746ce6ef58d1fd4fc5efe280a410cf7df3964113fd12ac5a7b8"
 }
