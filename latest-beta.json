@@ -2,16 +2,17 @@
   "versionCode": 2229,
   "versionName": "1.12.174",
   "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2229/habeda-2229-signed.apk",
-  "sha256": "d894c747d35181e3ae4d7374b479d41c84218a5f60d2d0e4ca6b40231436b6f5",
+  "sha256": "49112ad2dcc3523ae787ec7a3cd777adc57464d669dac6c9c46c4b1cc191f5bc",
   "size": 112193530,
   "changelog": [
     "الحالات: انشر حالة نص أو صورة، شوف حالات اللي بتلعب معاهم، وعلّم اللي شفته",
     "قايمة اللاعبين اللي لعبت معاهم محفوظة على جهازك (آخر ١٠٠)",
     "عرض صورة الحالة الجاية من السيرفر",
-    "باقي اللي في 2228: إصلاح بورت الغرفة"
+    "باقي اللي في 2228: إصلاح بورت الغرفة",
+    "قايمة المشاهدين بوقت كل واحد وبتتحدث كل ما تفتح"
   ],
   "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2229/patch-2228-2229.hpatch",
   "patchFrom": 2228,
-  "patchSize": 6870901,
-  "patchSha256": "5793fbc30e69559639d3129116c788f8e5e127725ed0007cf2495c5598daa976"
+  "patchSize": 6874012,
+  "patchSha256": "58b793f2a14618c6a72aafb891a87a9a1d5e086e7a8134695df99369c7f5a23c"
 }
