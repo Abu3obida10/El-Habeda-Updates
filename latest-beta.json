@@ -1,17 +1,17 @@
 {
-  "versionCode": 2231,
-  "versionName": "1.12.176",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2231/habeda-2231-signed.apk",
-  "sha256": "1fd9aa7905684cd768a3a9943b9eb7b3f58da61888dec5ad5c2b34a81d16940d",
+  "versionCode": 2232,
+  "versionName": "1.12.177",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2232/habeda-2232-signed.apk",
+  "sha256": "cc06f8f072f5e4d5f09c559e90d3e54add20d03a570b7007a46fac1fa85b1c04",
   "size": 112193530,
   "changelog": [
-    "العناوين والوصف في كروت الألعاب بقوا واضحين على البلاطة",
-    "أرقام إعداد سباركل برو بقت بأرقام اللعبة",
-    "إصلاح تسريب الكونترولرز في شاشات الدخول والغرفة والطلب",
-    "باقي اللي في 2230: الحالات وحفظ الروابط والأوسمة"
+    "أرقام اللعبة في عدّاد الناس في الأوردر، وعدّاد وقت الدور في إعداد المباراة",
+    "شيت سباركل برو: النص بقى مقروء، والشيبس في صف واحد",
+    "«٢٤ ساعة» في محرر الحالة بتمشي على إعداد الأرقام",
+    "نقط الموسم و«فاضل N مركز» في حسابي بيمشوا على الإعداد"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2231/patch-2230-2231.hpatch",
-  "patchFrom": 2230,
-  "patchSize": 6635894,
-  "patchSha256": "69e5e8cad28a459f7c8664a64517dadeb27f22be34b1c41a83ae63d76d0ba4eb"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2232/patch-2231-2232.hpatch",
+  "patchFrom": 2231,
+  "patchSize": 6635995,
+  "patchSha256": "c15c2c645fc61088be1116579966b1cf82ca51c94840b13075e588850025db99"
 }
