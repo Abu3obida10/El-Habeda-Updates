@@ -1,15 +1,17 @@
 {
-  "versionCode": 2228,
-  "versionName": "1.12.173",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2228/habeda-2228-signed.apk",
-  "sha256": "39d0c98487cae7027f85af1a19c25f087e3a5a83247791fa7b6a1bd801143c21",
-  "size": 111902614,
+  "versionCode": 2229,
+  "versionName": "1.12.174",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2229/habeda-2229-signed.apk",
+  "sha256": "d894c747d35181e3ae4d7374b479d41c84218a5f60d2d0e4ca6b40231436b6f5",
+  "size": 112193530,
   "changelog": [
-    "الغرفة: لو البورت ٤٨٧٢١ مشغول، التطبيق بيدور على البورتات البديلة وبيلاقي المضيف — الغرفة مكانتش بتفتح في الحالة دي",
-    "باقي اللي في 2227: إصلاحات الترجمة"
+    "الحالات: انشر حالة نص أو صورة، شوف حالات اللي بتلعب معاهم، وعلّم اللي شفته",
+    "قايمة اللاعبين اللي لعبت معاهم محفوظة على جهازك (آخر ١٠٠)",
+    "عرض صورة الحالة الجاية من السيرفر",
+    "باقي اللي في 2228: إصلاح بورت الغرفة"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2228/patch-2227-2228.hpatch",
-  "patchFrom": 2227,
-  "patchSize": 6611052,
-  "patchSha256": "985a264544ff3eaa8fd4d69d9368e2cb10bda34a8343d9af2695cc8f9ea3de39"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2229/patch-2228-2229.hpatch",
+  "patchFrom": 2228,
+  "patchSize": 6870901,
+  "patchSha256": "5793fbc30e69559639d3129116c788f8e5e127725ed0007cf2495c5598daa976"
 }
