@@ -1,16 +1,16 @@
 {
-  "versionCode": 2226,
-  "versionName": "1.12.171",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2226/habeda-2226-signed.apk",
-  "sha256": "ec6a152a0f54e8a5a07135c38cff1159120250ded395571892775098302852c3",
+  "versionCode": 2227,
+  "versionName": "1.12.172",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2227/habeda-2227-signed.apk",
+  "sha256": "236ddeb71a50f25c756d0a34bcb0fce9de18cea979627b7a2ab7922cd0d2d635",
   "size": 111902614,
   "changelog": [
-    "الإعدادات بقت أربع أقسام بدل تسعة، وصوت تختاره لكل تنبيه",
-    "الليبل العايم في الحقول بقى ليه بلاطته، فالإطار بيقف عند الكلمة",
-    "باقي اللي في 2225: صوت الأسئلة المصري، وحالات اللاعبين، وأسئلة الأصحاب، والصور المتأكدة"
+    "إصلاح ترجمة زرار «سمّع» في الإعدادات",
+    "إصلاح ترجمة في محرر الحالات",
+    "باقي اللي في 2226: الإعدادات في أربع أقسام والأصوات، وصوت الأسئلة المصري، وأسئلة الأصحاب"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2226/patch-2225-2226.hpatch",
-  "patchFrom": 2225,
-  "patchSize": 6887340,
-  "patchSha256": "6afd20c884fcd558d273c22d890f8e563530ddd1f6f0d24d55570d768b519ff9"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2227/patch-2226-2227.hpatch",
+  "patchFrom": 2226,
+  "patchSize": 6608605,
+  "patchSha256": "b071bacb3bce5d8c335b011485114f1074e60ecd4089aacd0be9c6760a9994d3"
 }
