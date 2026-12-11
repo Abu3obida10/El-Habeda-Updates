@@ -1,0 +1,18 @@
+{
+  "versionCode": 2224,
+  "versionName": "1.12.169",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2224/habeda-2224-signed.apk",
+  "sha256": "84788ed057452366473c9eff986a57ae3636e384b547bbe3946b1dd77959054a",
+  "size": 111709552,
+  "changelog": [
+    "أسئلة الأصحاب: اكتب سؤالك بإجابته واختياراته، بيتحفظ باسمك، وبيتلعب في الغرفة وعلى الموبايل بشارة «أسئلة فلان»",
+    "صور الكروت: ٦٠٦ صورة متأكدة إن اللي فيها هو صاحب الكارت، وكل صورة معاها نسبتها ورخصتها، وأي كارت من غير صورة حرة بيفضل أيقونة",
+    "الجوكر في الغرفة",
+    "الوضع السريع",
+    "كارت النتيجة"
+  ],
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2224/patch-2223-2224.hpatch",
+  "patchFrom": 2223,
+  "patchSize": 10327171,
+  "patchSha256": "6d0830654506d3c55b3621ef2ac2c53b18ba58f9d12123ebedb5171885a4aa95"
+}
