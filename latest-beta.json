@@ -1,16 +1,18 @@
 {
-  "versionCode": 2233,
-  "versionName": "1.12.178",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2233/habeda-2233-signed.apk",
-  "sha256": "5b5ddefddf7cfa5b570554b51a910301cec8141cc3887e7e0d65ce79aef84100",
-  "size": 112193530,
+  "versionCode": 2257,
+  "versionName": "1.12.202",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2257/habeda-2257-signed.apk",
+  "sha256": "3f0afaa5d6ffb34342cf03df9ab7426bfdbbe3a8ad23f7aab7917ddf501724bb",
+  "size": 109448261,
   "changelog": [
-    "الإعدادات بالهيكل الجديد: أقسام أوضح وحفظ للإعدادات",
-    "إصلاح قراءة لون النص في مفتاح المظهر",
-    "إصلاح bootstrap تست المراجعة (تستات بس)"
+    "أول خطوة في إعداد المباراة بقت «طريقة اللعب»: بدون فرق، فريق واحد، فريقين، أو أكتر من فريقين (لحد ٦ فرق)",
+    "إصلاح كراش شاشة التمثيل لما الماتش يبدأ بدون فرق",
+    "إصلاح قصّ رقم الثواني في حلقة «وقت الدور» على الموبايل الصغير بخط كبير",
+    "شبكة أمان لبدء اللعب وكارت إنقاذ بالعربي بدل شاشة فاضية لو حاجة وقعت",
+    "تقارير أخطاء داخلية للتحسين، من غير أي بيانات شخصية"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2233/patch-2232-2233.hpatch",
-  "patchFrom": 2232,
-  "patchSize": 6645327,
-  "patchSha256": "9e95d77e53eac53fe05d73da14b06742d9dc909fea196d38420ea73ed8eb9408"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2257/patch-2256-2257.hpatch",
+  "patchFrom": 2256,
+  "patchSize": 6699213,
+  "patchSha256": "f6bf8bc9dca360c01e0eba2380b6abc2a63457b64b7c3bc3a0dbb17f88ea8ca1"
 }
