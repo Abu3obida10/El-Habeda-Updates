@@ -1,14 +1,14 @@
 {
-  "versionCode": 2262,
-  "versionName": "1.12.208",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2262/habeda-2262-signed.apk",
-  "sha256": "4b7347369f0fcb9a2ae8056f4fc5670554e78554e3c2535f2e17276304ae1240",
+  "versionCode": 2263,
+  "versionName": "1.12.209",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2263/habeda-2263-signed.apk",
+  "sha256": "d82bff9db23c356520ad8400703703f0fb0701128efffc6dcf3af92f7356aba5",
   "size": 109448261,
   "changelog": [
-    "سطر حالة الخطوة بقى سطر واحد ومش بيلمس شرايط التقدم، ومساحة أوضح تحت آخر صف في قائمة أقسام التمثيل وشبكة البطاقات."
+    "آخر محتوى في كل شاشة بيسكرول بيطلع كامل فوق حافة الشاشة، والفحص بقى اختبار بيلف على ١٢ شاشة."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2262/patch-2261-2262.hpatch",
-  "patchFrom": 2261,
-  "patchSize": 6702880,
-  "patchSha256": "fe966051929fae3ac8375a85c85a29d02e22c6a489244b139ad9e4ab586f11f7"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2263/patch-2262-2263.hpatch",
+  "patchFrom": 2262,
+  "patchSize": 6702850,
+  "patchSha256": "a0ae542c7db273ab0e39d8b0c3ad555afa09bed8ce77ba0c73f8f11b0480d036"
 }
