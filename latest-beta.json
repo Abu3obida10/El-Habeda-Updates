@@ -1,14 +1,14 @@
 {
-  "versionCode": 2265,
-  "versionName": "1.12.211",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2265/habeda-2265-signed.apk",
-  "sha256": "b903428ebfbe1b631ddcec3bdf1e9e0ef4e63a853de6a6702e6e66021b63ba78",
+  "versionCode": 2266,
+  "versionName": "1.12.212",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2266/habeda-2266-signed.apk",
+  "sha256": "b98bac0beb3b4a728dd3e9457c39efeca64258778b5f17e6e689c2d075973666",
   "size": 109448261,
   "changelog": [
-    "سطر «المتبقي» في شاشة البطاقات بقى مش ملزوق في حافة الشاشة من فوق، والحارس بقى يقيس أول عنصر كمان."
+    "هيدر الإعدادات والنتائج بقى شريط باين بحد وظل واضح تحته، والصف اللي عنده بيتقطع عند حد ظاهر مش على أبيض على أبيض."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2265/patch-2264-2265.hpatch",
-  "patchFrom": 2264,
-  "patchSize": 6705756,
-  "patchSha256": "569cbf3d2401e4c5326fd2cea63e85b2ea11c8c384edf311a956908af24ad379"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2266/patch-2265-2266.hpatch",
+  "patchFrom": 2265,
+  "patchSize": 6705863,
+  "patchSha256": "f61dc4bf057d976ad4b7396cafdb7770df8d12c3f0e1eb1653f0a40926f154cd"
 }
