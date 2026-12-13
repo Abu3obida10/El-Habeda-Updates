@@ -1,14 +1,14 @@
 {
-  "versionCode": 2275,
-  "versionName": "1.12.221",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2275/habeda-2275-signed.apk",
-  "sha256": "6e3ee92b93feb400b8c815850baf16fb27cf437112414151e42cbba808c9f0aa",
+  "versionCode": 2276,
+  "versionName": "1.12.222",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2276/habeda-2276-signed.apk",
+  "sha256": "34c61d93d198deac986e7f199ba5a6fe416f4567dd88dcf98e0e25029b392405",
   "size": 109448261,
   "changelog": [
-    "كروت التمثيل: شريط الدور وسطر سحب عشوائي بقوا جوه السكرول، مفيش كارت بيتقطع. وزرار «التالي» في إعداد المباراة بقى ظاهر ومقروء في حالته المعطّلة"
+    "كارت التمثيل: اسم الممثل بقى غامق على الكارت الفاتح (كان أبيض على أبيض). وشريط «ابدأ التمثيل / رجوع للبطاقات» بقى جوه السكرول مش ملزوق تحت"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2275/patch-2274-2275.hpatch",
-  "patchFrom": 2274,
-  "patchSize": 6702968,
-  "patchSha256": "e4bcc3f887ae968459d4ac7ab9d04fe71f7148570cac17182e0ed9bcf97524f7"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2276/patch-2275-2276.hpatch",
+  "patchFrom": 2275,
+  "patchSize": 6702946,
+  "patchSha256": "9d99fc5b22b930f651ba072c5c1dc5208b4ca254cb5629b991eb414dad722dd1"
 }
