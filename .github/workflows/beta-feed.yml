@@ -1,0 +1,98 @@
+# Keeps the feed the app reads in step with the releases.
+#
+# The app's «حدّث دلوقتي» reads latest-beta.json from this repo's main branch. For ten builds nothing
+# wrote it (it sat at 2233 while the app was on 2257), so every phone was told the feed was behind and
+# no update was ever offered. This workflow writes it on every published prerelease: version, build,
+# link, size, sha256 and the patch entry, taken from the assets that were actually uploaded.
+#
+# latest.json - the feed people who are not on the test channel read - is never touched here. It moves
+# on the owner's word.
+name: beta feed
+
+on:
+  release:
+    types: [published, edited]
+
+permissions:
+  contents: write
+
+jobs:
+  feed:
+    if: github.event.release.prerelease == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: write latest-beta.json from the release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          set -eu
+          python3 - <<'PY'
+          import hashlib, json, os, urllib.request
+
+          tag = os.environ['TAG']
+          api = 'https://api.github.com/repos/%s/releases/tags/%s' % (os.environ['GITHUB_REPOSITORY'], tag)
+          req = urllib.request.Request(api, headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                                                    'Accept': 'application/vnd.github+json'})
+          rel = json.load(urllib.request.urlopen(req))
+          apk = [a for a in rel['assets'] if a['name'].startswith('habeda-') and a['name'].endswith('-signed.apk')]
+          if not apk:
+              raise SystemExit('no signed apk on %s' % tag)
+          apk = apk[0]
+          code = int(apk['name'].split('-')[1])
+          patch = next((a for a in rel['assets'] if a['name'].startswith('patch-') and a['name'].endswith('.hpatch')), None)
+
+          def sha256(url, name):
+              path = '/tmp/' + name
+              urllib.request.urlretrieve(url, path)
+              h = hashlib.sha256()
+              with open(path, 'rb') as f:
+                  for b in iter(lambda: f.read(1 << 20), b''):
+                      h.update(b)
+              size = os.path.getsize(path)
+              os.remove(path)
+              return h.hexdigest(), size
+
+          apk_sha, apk_size = sha256(apk['browser_download_url'], apk['name'])
+          feed = {'versionCode': code,
+                  'versionName': rel['name'].split('(')[0].strip() or tag,
+                  'apkUrl': apk['browser_download_url'],
+                  'sha256': apk_sha,
+                  'size': apk_size,
+                  'changelog': [l.strip('- ').strip() for l in (rel.get('body') or '').splitlines() if l.strip()]}
+          if patch:
+              p_sha, p_size = sha256(patch['browser_download_url'], patch['name'])
+              frm = patch['name'].replace('patch-', '').split('-')[0]
+              feed.update({'patchUrl': patch['browser_download_url'], 'patchFrom': int(frm),
+                           'patchSize': p_size, 'patchSha256': p_sha})
+          open('latest-beta.json', 'w', encoding='utf-8').write(json.dumps(feed, ensure_ascii=False, indent=2) + '\n')
+          print('wrote latest-beta.json for', code)
+          PY
+
+      - name: commit when it changed
+        run: |
+          set -eu
+          if git diff --quiet -- latest-beta.json; then
+            echo "feed already says this build"
+          else
+            git config user.name "instinct-feed"
+            git config user.email "feed@users.noreply.github.com"
+            git add latest-beta.json
+            git commit -m "beta feed: $(python3 -c "import json;print(json.load(open('latest-beta.json'))['versionCode'])")"
+            git push
+          fi
+
+      - name: prove the app's feed serves this build
+        run: |
+          set -eu
+          WANT=$(python3 -c "import json;print(json.load(open('latest-beta.json'))['versionCode'])")
+          i=0
+          while [ $i -lt 20 ]; do
+            GOT=$(curl -s "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/latest-beta.json?cb=$(date +%s)" \
+              | python3 -c "import sys,json;print(json.load(sys.stdin).get('versionCode',''))" || true)
+            [ "$GOT" = "$WANT" ] && { echo "OK latest-beta.json serves $WANT"; exit 0; }
+            i=$((i+1)); sleep 3
+          done
+          echo "FAIL latest-beta.json still serves '$GOT', wanted $WANT" >&2; exit 1
