@@ -1,15 +1,14 @@
 {
-  "versionCode": 2259,
-  "versionName": "1.12.204",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2259/habeda-2259-signed.apk",
-  "sha256": "35f17415731623222387b695005bffae10918d6a38a1f362e5ea008ec6e9ab6c",
+  "versionCode": 2260,
+  "versionName": "1.12.206",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2260/habeda-2260-signed.apk",
+  "sha256": "3655f6926d6e33420a23abc345f063506c33e4f84541de4d63b328fa7f9e47c5",
   "size": 109448261,
   "changelog": [
-    "شاشة الإعداد: «تغيير الطريقة» بقى سطر واحد ومش تحت زرار الرجوع",
-    "شاشة التمثيل: أسماء الأقسام مش بتتقص، وزرار «اسحب» بيوصل له بالسكرول كامل"
+    "شاشة البطاقات: البار العائم اتشال، البطاقة بتتفتح بدوسة تانية عليها، و«المتبقي» بقى سطر صغير فوق الشبكة."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2259/patch-2258-2259.hpatch",
-  "patchFrom": 2258,
-  "patchSize": 6704191,
-  "patchSha256": "3db59a16404bc17fba7fcb803ed9c2d6068791493d50e36eb0cd564f567e4544"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2260/patch-2259-2260.hpatch",
+  "patchFrom": 2259,
+  "patchSize": 6702863,
+  "patchSha256": "0e331ade9364c78c42f43d038cc5ec68baf3a386a9a02e837cf581d0c9e4ffa5"
 }
