@@ -1,14 +1,14 @@
 {
-  "versionCode": 2272,
-  "versionName": "1.12.218",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2272/habeda-2272-signed.apk",
-  "sha256": "8ec82fd0acbf8655fcb99591ce6d3f1ee643b91dbc824a0c48ade05ee5e44d25",
+  "versionCode": 2273,
+  "versionName": "1.12.219",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2273/habeda-2273-signed.apk",
+  "sha256": "ce53e2e3698595a3b66a30072dede3aa9943ca5a0f1667cf86089ad7dee0bf67",
   "size": 109448261,
   "changelog": [
-    "شريط العنوان بقى جوه الصفحة في: الجديد، الملف الشخصي، الترتيب، ونوافذ الإعدادات الفرعية — مش فوق المحتوى، فمفيش سطر بيتقطع عند حد الشريط"
+    "حسابي وصفحات المساعدة: شريط العنوان بقى جوه السكرول نفسه — مفيش أي سطر بيتقطع عند حد الشريط، ولا حتى أول سطر والشريط لسه ظاهر"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2272/patch-2271-2272.hpatch",
-  "patchFrom": 2271,
-  "patchSize": 6706962,
-  "patchSha256": "f5c7911fe6381691d2f94b98898633c3a4a35c8a1bb0052f947d436a3e2ca788"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2273/patch-2272-2273.hpatch",
+  "patchFrom": 2272,
+  "patchSize": 6707161,
+  "patchSha256": "b7523c737a114b111b2ac4562afa4fdf5c297bed5b2e9e5df1ac9822738ee7e7"
 }
