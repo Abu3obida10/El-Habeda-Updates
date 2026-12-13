@@ -1,14 +1,14 @@
 {
-  "versionCode": 2270,
-  "versionName": "1.12.216",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2270/habeda-2270-signed.apk",
-  "sha256": "0081deec4352ca6b4ebe203abd8e1ff6939ec5a2c814119892113838b6ad5175",
+  "versionCode": 2271,
+  "versionName": "1.12.217",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2271/habeda-2271-signed.apk",
+  "sha256": "700346d6de24d20d79c94c36018954d5ef636e6a738a0e94595688e3538cbbb8",
   "size": 109448261,
   "changelog": [
-    "الشريط العلوي بيقفل مع أي حركة للصفحة، مش بس بحركة الإصبع."
+    "شاشة النتائج: شريط العنوان بقى جزء من الصفحة نفسها وبينزل مع المحتوى، فسطر «الفائز» مش بيتقطع عند حد الشريط"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2270/patch-2269-2270.hpatch",
-  "patchFrom": 2269,
-  "patchSize": 6706437,
-  "patchSha256": "741c44d79097723276722f8c2673dd55b63d20412a5bf3db8200c97996768f4e"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2271/patch-2270-2271.hpatch",
+  "patchFrom": 2270,
+  "patchSize": 6706497,
+  "patchSha256": "831e66fa0eba60c25a2c50c0903d8f6e203741e28aa1610c582b7c7c41346dfc"
 }
