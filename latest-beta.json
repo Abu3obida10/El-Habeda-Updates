@@ -1,14 +1,14 @@
 {
-  "versionCode": 2267,
-  "versionName": "1.12.213",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2267/habeda-2267-signed.apk",
-  "sha256": "2243f83acc271b47a798f17eba13dd04176f463bbc123730145d8884d005808a",
+  "versionCode": 2268,
+  "versionName": "1.12.214",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2268/habeda-2268-signed.apk",
+  "sha256": "61ca988654dbf8f47d883e2823e106e391e57fe5e30ea68bddbca981f2ebc75d",
   "size": 109448261,
   "changelog": [
-    "الصف اللي بيطلع من أعلى الصفحة بقى بيتلاشى بتدرّج بدل ما يتقطع في نص الحرف."
+    "التلاشي فوق الصفحة بقى بارتفاع سطر كامل عند الخط الكبير."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2267/patch-2266-2267.hpatch",
-  "patchFrom": 2266,
-  "patchSize": 6706120,
-  "patchSha256": "238812a859b613906b994a038d9466dbeb1951f3c9d575edfdd4817044d86bfd"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2268/patch-2267-2268.hpatch",
+  "patchFrom": 2267,
+  "patchSize": 6706283,
+  "patchSha256": "62c574eb10d348bc7f3811995531332b50eb5bf85e405704885e039f07db472b"
 }
