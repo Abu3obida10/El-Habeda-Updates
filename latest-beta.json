@@ -1,14 +1,14 @@
 {
-  "versionCode": 2266,
-  "versionName": "1.12.212",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2266/habeda-2266-signed.apk",
-  "sha256": "b98bac0beb3b4a728dd3e9457c39efeca64258778b5f17e6e689c2d075973666",
+  "versionCode": 2267,
+  "versionName": "1.12.213",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2267/habeda-2267-signed.apk",
+  "sha256": "2243f83acc271b47a798f17eba13dd04176f463bbc123730145d8884d005808a",
   "size": 109448261,
   "changelog": [
-    "هيدر الإعدادات والنتائج بقى شريط باين بحد وظل واضح تحته، والصف اللي عنده بيتقطع عند حد ظاهر مش على أبيض على أبيض."
+    "الصف اللي بيطلع من أعلى الصفحة بقى بيتلاشى بتدرّج بدل ما يتقطع في نص الحرف."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2266/patch-2265-2266.hpatch",
-  "patchFrom": 2265,
-  "patchSize": 6705863,
-  "patchSha256": "f61dc4bf057d976ad4b7396cafdb7770df8d12c3f0e1eb1653f0a40926f154cd"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2267/patch-2266-2267.hpatch",
+  "patchFrom": 2266,
+  "patchSize": 6706120,
+  "patchSha256": "238812a859b613906b994a038d9466dbeb1951f3c9d575edfdd4817044d86bfd"
 }
