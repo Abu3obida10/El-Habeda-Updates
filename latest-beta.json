@@ -1,14 +1,14 @@
 {
-  "versionCode": 2260,
-  "versionName": "1.12.206",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2260/habeda-2260-signed.apk",
-  "sha256": "3655f6926d6e33420a23abc345f063506c33e4f84541de4d63b328fa7f9e47c5",
+  "versionCode": 2261,
+  "versionName": "1.12.207",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2261/habeda-2261-signed.apk",
+  "sha256": "d4534676c2ccf52176e93666a7f0f0ba2db3578709c339e8b2a4de84e27e8cfd",
   "size": 109448261,
   "changelog": [
-    "شاشة البطاقات: البار العائم اتشال، البطاقة بتتفتح بدوسة تانية عليها، و«المتبقي» بقى سطر صغير فوق الشبكة."
+    "بلاطة لسه بتجهّز بقت تقول «لسه بنجهّز الألعاب» بدل ما تسكت، والفورم بقى يرفض نفس الشكوى لو اتبعتت تاني في ١٠ دقايق."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2260/patch-2259-2260.hpatch",
-  "patchFrom": 2259,
-  "patchSize": 6702863,
-  "patchSha256": "0e331ade9364c78c42f43d038cc5ec68baf3a386a9a02e837cf581d0c9e4ffa5"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2261/patch-2260-2261.hpatch",
+  "patchFrom": 2260,
+  "patchSize": 6702450,
+  "patchSha256": "91bbb2069618376d8a8463208b523c4b28d6ef543edb51a7f2d99c0f64438e83"
 }
