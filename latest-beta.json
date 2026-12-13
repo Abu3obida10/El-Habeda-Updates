@@ -1,14 +1,14 @@
 {
-  "versionCode": 2271,
-  "versionName": "1.12.217",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2271/habeda-2271-signed.apk",
-  "sha256": "700346d6de24d20d79c94c36018954d5ef636e6a738a0e94595688e3538cbbb8",
+  "versionCode": 2272,
+  "versionName": "1.12.218",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2272/habeda-2272-signed.apk",
+  "sha256": "8ec82fd0acbf8655fcb99591ce6d3f1ee643b91dbc824a0c48ade05ee5e44d25",
   "size": 109448261,
   "changelog": [
-    "شاشة النتائج: شريط العنوان بقى جزء من الصفحة نفسها وبينزل مع المحتوى، فسطر «الفائز» مش بيتقطع عند حد الشريط"
+    "شريط العنوان بقى جوه الصفحة في: الجديد، الملف الشخصي، الترتيب، ونوافذ الإعدادات الفرعية — مش فوق المحتوى، فمفيش سطر بيتقطع عند حد الشريط"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2271/patch-2270-2271.hpatch",
-  "patchFrom": 2270,
-  "patchSize": 6706497,
-  "patchSha256": "831e66fa0eba60c25a2c50c0903d8f6e203741e28aa1610c582b7c7c41346dfc"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2272/patch-2271-2272.hpatch",
+  "patchFrom": 2271,
+  "patchSize": 6706962,
+  "patchSha256": "f5c7911fe6381691d2f94b98898633c3a4a35c8a1bb0052f947d436a3e2ca788"
 }
