@@ -1,14 +1,14 @@
 {
-  "versionCode": 2261,
-  "versionName": "1.12.207",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2261/habeda-2261-signed.apk",
-  "sha256": "d4534676c2ccf52176e93666a7f0f0ba2db3578709c339e8b2a4de84e27e8cfd",
+  "versionCode": 2262,
+  "versionName": "1.12.208",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2262/habeda-2262-signed.apk",
+  "sha256": "4b7347369f0fcb9a2ae8056f4fc5670554e78554e3c2535f2e17276304ae1240",
   "size": 109448261,
   "changelog": [
-    "بلاطة لسه بتجهّز بقت تقول «لسه بنجهّز الألعاب» بدل ما تسكت، والفورم بقى يرفض نفس الشكوى لو اتبعتت تاني في ١٠ دقايق."
+    "سطر حالة الخطوة بقى سطر واحد ومش بيلمس شرايط التقدم، ومساحة أوضح تحت آخر صف في قائمة أقسام التمثيل وشبكة البطاقات."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2261/patch-2260-2261.hpatch",
-  "patchFrom": 2260,
-  "patchSize": 6702450,
-  "patchSha256": "91bbb2069618376d8a8463208b523c4b28d6ef543edb51a7f2d99c0f64438e83"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2262/patch-2261-2262.hpatch",
+  "patchFrom": 2261,
+  "patchSize": 6702880,
+  "patchSha256": "fe966051929fae3ac8375a85c85a29d02e22c6a489244b139ad9e4ab586f11f7"
 }
