@@ -1,14 +1,14 @@
 {
-  "versionCode": 2264,
-  "versionName": "1.12.210",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2264/habeda-2264-signed.apk",
-  "sha256": "b642de7a672a335e7a1e1a842e27770b613051d637c3c7b15b44bf4a91a7baa0",
+  "versionCode": 2265,
+  "versionName": "1.12.211",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2265/habeda-2265-signed.apk",
+  "sha256": "b903428ebfbe1b631ddcec3bdf1e9e0ef4e63a853de6a6702e6e66021b63ba78",
   "size": 109448261,
   "changelog": [
-    "شبكة البطاقات بقت ٣ أعمدة على 320 من غير قطع من اليمين، وشريط الصفحة بقى ليه حد ظاهر، وصف عدد اللاعبين في إعدادات الغرفة مش بيفيض."
+    "سطر «المتبقي» في شاشة البطاقات بقى مش ملزوق في حافة الشاشة من فوق، والحارس بقى يقيس أول عنصر كمان."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2264/patch-2263-2264.hpatch",
-  "patchFrom": 2263,
-  "patchSize": 6705724,
-  "patchSha256": "5c9061856d1e9f5aa84909440802081da165d95077f8cc05cbfb28bcf0ab8ce0"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2265/patch-2264-2265.hpatch",
+  "patchFrom": 2264,
+  "patchSize": 6705756,
+  "patchSha256": "569cbf3d2401e4c5326fd2cea63e85b2ea11c8c384edf311a956908af24ad379"
 }
