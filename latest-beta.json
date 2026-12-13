@@ -1,18 +1,19 @@
 {
-  "versionCode": 2257,
-  "versionName": "1.12.202",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2257/habeda-2257-signed.apk",
-  "sha256": "3f0afaa5d6ffb34342cf03df9ab7426bfdbbe3a8ad23f7aab7917ddf501724bb",
+  "versionCode": 2258,
+  "versionName": "1.12.203",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2258/habeda-2258-signed.apk",
+  "sha256": "e93a71abd827f2015825d8d2b4f008016e5ef55541696eb310a3afecfaafb4d7",
   "size": 109448261,
   "changelog": [
-    "أول خطوة في إعداد المباراة بقت «طريقة اللعب»: بدون فرق، فريق واحد، فريقين، أو أكتر من فريقين (لحد ٦ فرق)",
-    "إصلاح كراش شاشة التمثيل لما الماتش يبدأ بدون فرق",
-    "إصلاح قصّ رقم الثواني في حلقة «وقت الدور» على الموبايل الصغير بخط كبير",
-    "شبكة أمان لبدء اللعب وكارت إنقاذ بالعربي بدل شاشة فاضية لو حاجة وقعت",
-    "تقارير أخطاء داخلية للتحسين، من غير أي بيانات شخصية"
+    "شيت «اطلب دابل/هاتريك» بقى شيت سُفلي محترم: بيقفل فورًا لما تأكد الطلب، والطلب بيظهر كبادج واضح مع زر إلغاء",
+    "سطر «المتبقي» في شاشة التمثيل مش بيتقص تحت كارت الدور",
+    "«تغيير طريقة اللعب» مش بيتغطى بزرار الرجوع، والصفحة بترجع لأولها لما تختار طريقة اللعب",
+    "زرار «التالي» وهو معطّل بقى مقروء (كان لونه زي الخلفية)",
+    "شاشة النتيجة بتقول «نقاط» صح بدل «نقطة»",
+    "فرز شامل: ١١٢ سكرين (عربي/إنجليزي × موبايل/تلفزيون) من غير أي تداخل أو قص"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2257/patch-2256-2257.hpatch",
-  "patchFrom": 2256,
-  "patchSize": 6699213,
-  "patchSha256": "f6bf8bc9dca360c01e0eba2380b6abc2a63457b64b7c3bc3a0dbb17f88ea8ca1"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2258/patch-2257-2258.hpatch",
+  "patchFrom": 2257,
+  "patchSize": 6703858,
+  "patchSha256": "dc3b3eed2fe14f8cc2f8ef84c6ab0a96da36688687b7868355115cd4d090ea14"
 }
