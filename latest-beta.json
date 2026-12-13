@@ -1,14 +1,14 @@
 {
-  "versionCode": 2273,
-  "versionName": "1.12.219",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2273/habeda-2273-signed.apk",
-  "sha256": "ce53e2e3698595a3b66a30072dede3aa9943ca5a0f1667cf86089ad7dee0bf67",
+  "versionCode": 2274,
+  "versionName": "1.12.220",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2274/habeda-2274-signed.apk",
+  "sha256": "742b4ed2bcfcab1cec8c2659e08cae6494313c448496c54423c5267721ab2db2",
   "size": 109448261,
   "changelog": [
-    "حسابي وصفحات المساعدة: شريط العنوان بقى جوه السكرول نفسه — مفيش أي سطر بيتقطع عند حد الشريط، ولا حتى أول سطر والشريط لسه ظاهر"
+    "صفحة القواعد وشاشة الكروت: الشريط والعداد والفلاتر بقوا جوه السكرول — مفيش كارت بيتقطع عند حد أي عنصر ثابت"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2273/patch-2272-2273.hpatch",
-  "patchFrom": 2272,
-  "patchSize": 6707161,
-  "patchSha256": "b7523c737a114b111b2ac4562afa4fdf5c297bed5b2e9e5df1ac9822738ee7e7"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2274/patch-2273-2274.hpatch",
+  "patchFrom": 2273,
+  "patchSize": 6704522,
+  "patchSha256": "80dffac7db86aacfb588254362294ed684e064626030cfdf0884d474f8181016"
 }
