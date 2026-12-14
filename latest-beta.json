@@ -1,16 +1,15 @@
 {
-  "versionCode": 2293,
-  "versionName": "1.12.210",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2293/habeda-2293-signed.apk",
-  "sha256": "78a90b9ed76e24a012e5fa640e3e1ad3353176649a1e4b3c2e1f678527e62241",
+  "versionCode": 2294,
+  "versionName": "1.12.211",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2294/habeda-2294-signed.apk",
+  "sha256": "60107f7cb2d089e854061f16281b15e69c319edcfefc2b818c73eab2cf1ea607",
   "size": 121376422,
   "changelog": [
-    "- «في مشكلة»: زرار صغير في كل شاشة، في نفس المكان، بيصوّر الشاشة ويعرضها لك قبل ما تتبعت، وتقدر تشيلها وتكمّل من غيرها — ومعاها آخر الأخطاء (من غير أي بيانات شخصية).",
-    "- استكمال المباراة: جولة «الجاسوس» بترجع زي ما كانت لو التطبيق اتقفل في نصها (الكلمة، الجواسيس، الطور، النقاط).",
-    "- تليمتري مجمّعة (اللعبة اللي اتفتحت والكارت اللي بيغلطوا فيه) للتقرير الأسبوعي — أرقام بس."
+    "- إصلاح تقصيص شريط اللاعب في قايمة الغرف (كان بيفيض ٢ بكسل).",
+    "- اسم اللاعب مايتقطعش عند ٣ سطور، وعنوان خطوات الإعداد بيلف بدل ما يتقطع في المقاس الكبير."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2293/patch-2292-2293.hpatch",
-  "patchFrom": 2292,
-  "patchSize": 6805824,
-  "patchSha256": "d72db8cbe1b57953aecf745b6e89c6370b26010158eedbe203bc28cbb8f62351"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2294/patch-2293-2294.hpatch",
+  "patchFrom": 2293,
+  "patchSize": 6805848,
+  "patchSha256": "31bc8c25ca373a26de4a252261c360cbc3ca85fb822aa13d622d1f624faf2b3e"
 }
