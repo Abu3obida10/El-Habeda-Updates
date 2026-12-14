@@ -1,16 +1,16 @@
 {
-  "versionCode": 2292,
-  "versionName": "1.12.209",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2292/habeda-2292-signed.apk",
-  "sha256": "b483c21c4f6e7046b5e0ef8f64dffb5a1ffcccaa9cb91cd2ab830fdd2945241f",
+  "versionCode": 2293,
+  "versionName": "1.12.210",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2293/habeda-2293-signed.apk",
+  "sha256": "78a90b9ed76e24a012e5fa640e3e1ad3353176649a1e4b3c2e1f678527e62241",
   "size": 121376422,
   "changelog": [
-    "- «في مشكلة»: زرار صغير في كل شاشة، بيصوّر الشاشة ويعرضها لك قبل ما تتبعت، وتقدر تشيلها وتكمّل من غيرها — ومعاها آخر الأخطاء (من غير أي بيانات شخصية).",
+    "- «في مشكلة»: زرار صغير في كل شاشة، في نفس المكان، بيصوّر الشاشة ويعرضها لك قبل ما تتبعت، وتقدر تشيلها وتكمّل من غيرها — ومعاها آخر الأخطاء (من غير أي بيانات شخصية).",
     "- استكمال المباراة: جولة «الجاسوس» بترجع زي ما كانت لو التطبيق اتقفل في نصها (الكلمة، الجواسيس، الطور، النقاط).",
     "- تليمتري مجمّعة (اللعبة اللي اتفتحت والكارت اللي بيغلطوا فيه) للتقرير الأسبوعي — أرقام بس."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2292/patch-2291-2292.hpatch",
-  "patchFrom": 2291,
-  "patchSize": 6805798,
-  "patchSha256": "8102cef90650a0d33d23fc9a9da221caa88d90394e53c8affac1f2236d7a5064"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2293/patch-2292-2293.hpatch",
+  "patchFrom": 2292,
+  "patchSize": 6805824,
+  "patchSha256": "d72db8cbe1b57953aecf745b6e89c6370b26010158eedbe203bc28cbb8f62351"
 }
