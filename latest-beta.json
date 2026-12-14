@@ -1,14 +1,14 @@
 {
-  "versionCode": 2298,
-  "versionName": "1.12.215",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2298/habeda-2298-signed.apk",
-  "sha256": "ed8366fbd1a4fe36d9698abee279ac4207680502d0b2e0479423b66756b73d25",
+  "versionCode": 2299,
+  "versionName": "1.12.216",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2299/habeda-2299-signed.apk",
+  "sha256": "c6184f43ef2a4970dd6b77181447321e8886e0ad08d7de7707e9af067630e91a",
   "size": 121441958,
   "changelog": [
-    "- الغرف: لو السيرفر رد بخطأ من عنده، التطبيق بيحاول تاني مرتين (بعد ١.٥ ثانية وبعد ٤ ثواني) قبل ما يقول للاعب إن الغرف مش شغالة. لو الرد 4xx (كود غلط أو غرفة مش موجودة) مفيش إعادة محاولة."
+    "- زرار «في مشكلة»: أول ضغطة كانت بترمي خطأ والورقة مبتبانش. بقى بيفتح على شاشة التطبيق نفسها وبيشتغل من أي صفحة."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2298/patch-2297-2298.hpatch",
-  "patchFrom": 2297,
-  "patchSize": 6812634,
-  "patchSha256": "ac57cf803f4c311455c334d4b41e14f28253e001cde9d01d426b8d819b21a2b7"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2299/patch-2298-2299.hpatch",
+  "patchFrom": 2298,
+  "patchSize": 6812547,
+  "patchSha256": "a939abd790f972491adfb6cdcfc07a022e5278760268ac3c2837c8aaf2b24609"
 }
