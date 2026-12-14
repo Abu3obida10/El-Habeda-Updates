@@ -1,19 +1,18 @@
 {
-  "versionCode": 2288,
-  "versionName": "1.12.205",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2288/habeda-2288-signed.apk",
-  "sha256": "cfe5577d4ed2f1eabfa62fb5d81e8f662e4110ad4405d35d121f7f0dbfa63e71",
+  "versionCode": 2289,
+  "versionName": "1.12.206",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2289/habeda-2289-signed.apk",
+  "sha256": "b7ee75857acb700f81c70a6586d5b3b6249df5e30d9bfde6cd52fbaaa879cf00",
   "size": 107677149,
   "changelog": [
-    "بناء ٢٢٨٨: أسئلة أكتر",
-    "- بنك الدوريات: ٨٢٩ سؤال جديد (بطل ووصيف لكل موسم في ٧ دوريات، كل سؤال بمصدره).",
-    "- ٧٠٠ سؤال أفلام مصرية (٣٥٠ فيلم، سنة الإنتاج والمخرج).",
-    "- ١٦ مقطع صوت ميت اتشال من التطبيق.",
-    "- البنك بقى ٤٩٢٩٢ سؤال، بدون أي تكرار.",
-    "- حجم التطبيق نزل شوية (٩٩٬٨٥٦ بايت أقل من ٢٢٨٧) رغم زيادة الأسئلة."
+    "بناء ٢٢٨٩: الشريط العلوي والصفحات واللوك",
+    "- الشريط العلوي بيرجع بفليك لفوق في أي مكان في الصفحة، مش بس لما توصل لأولها.",
+    "- الصفحات اللي بتتفتح (عارض الحالة، البروفايل، تاب التحديثات، الكويز) بقت تتبع اللوك: لو غيّرت اللوك وهي مفتوحة بتتغيّر معاك بدل ما تفضل بألوان اللوك القديم.",
+    "- حالة البروفايل: فورم النشر بيقفل فورًا لما تدوس «انشر الحالة» بدل ما يستنى الشبكة، ولو الحفظ فشل بيرجع بالكلام اللي كتبته.",
+    "- على اللوك الفاتح: حبر شيب المستوى، وكروت النصيحة، وشارة «سؤال فلان»، وزرار المساعدة العايم بقوا من ألوان اللوك بدل ألوان ثابتة كانت بتطلع غامقة أو مش مقروءة."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2288/patch-2287-2288.hpatch",
-  "patchFrom": 2287,
-  "patchSize": 11376286,
-  "patchSha256": "fc46ed143f228191c17bad4df2e44b50c43c44791a7253e05d47525012c51cbb"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2289/patch-2288-2289.hpatch",
+  "patchFrom": 2288,
+  "patchSize": 6729089,
+  "patchSha256": "ec18c6647b2f4bf2ceee08cf892a21e144ce754cd89cc6ac6ca8aeeb83fddbd7"
 }
