@@ -1,15 +1,17 @@
 {
-  "versionCode": 2285,
-  "versionName": "1.12.202",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2285/habeda-2285-signed.apk",
-  "sha256": "333e4cba9321b25cb189ee42b1f2fab2ef7d9f8c29e7d84d384ed327a35e7ec6",
+  "versionCode": 2286,
+  "versionName": "1.12.203",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2286/habeda-2286-signed.apk",
+  "sha256": "dc27da231ca3e7f2be814d5bad8673fa143465978bd0aa98e4a252d34242a587",
   "size": 107777005,
   "changelog": [
-    "التحديث بيوصّل اللعبة لآخر نسخة (1.12.202، بناء 2285) — كل اللي اتعمل في النسخ التجريبية اللي فاتت بقى في النسخة العامة.",
-    "أهم حاجة في البناء ده: رقم النسخة اللي التطبيق بيعرضه بقى مطابق للنسخة اللي بتنزلها فعلاً."
+    "بناء ٢٢٨٦: حالة البروفايل",
+    "- لما تدوس «انشر الحالة» الفورم بيقفل فورًا وترجع لكارت العرض، بدل ما كان يستنى الشبكة ويفضل مفتوح.",
+    "- لو الحفظ على الجهاز فشل، الفورم بيرجع تاني والكلام اللي كتبته بيفضل جواه، ومفيش رسالة بتقول «اتحفظ» قبل ما يحصل فعلاً.",
+    "- مفيش أي تغيير في باقي الشاشات."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2285/patch-2284-2285.hpatch",
-  "patchFrom": 2284,
-  "patchSize": 6731426,
-  "patchSha256": "80aedc0d3c2ed4f25fb11b2307e425411224cac93681734fa22790db89cfea96"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2286/patch-2285-2286.hpatch",
+  "patchFrom": 2285,
+  "patchSize": 6731823,
+  "patchSha256": "af38863c8fc9398cde5a8a67cdaf3b0e51b4b62bd75c0ecab7bb89d00d17450a"
 }
