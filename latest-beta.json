@@ -1,17 +1,19 @@
 {
-  "versionCode": 2287,
-  "versionName": "1.12.204",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2287/habeda-2287-signed.apk",
-  "sha256": "37851a3cc2dd699e7421200bd993e44494f0e9cd78f28201c4aac3b749ed4536",
-  "size": 107777005,
+  "versionCode": 2288,
+  "versionName": "1.12.205",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2288/habeda-2288-signed.apk",
+  "sha256": "cfe5577d4ed2f1eabfa62fb5d81e8f662e4110ad4405d35d121f7f0dbfa63e71",
+  "size": 107677149,
   "changelog": [
-    "بناء ٢٢٨٧: تصحيح إجابات الجنسية",
-    "- ٤٣ سؤال «ما جنسية اللاعب…؟» كانوا بيجاوبوا «مصر» على لاعبين مش مصريين (تونس، غانا، أنغولا، السنغال، الجزائر، ليبيا، البرازيل وغيرهم). الإجابات اتصلحت من بيانات اللاعبين نفسها، مش من بلد الدوري.",
-    "- اتأكدنا إن القاعدة اللي جوه التطبيق هي اللي فيها التصحيح: ٤٤ إجابة اتغيرت من «مصر» للجنسية الصح، وعدد الأسئلة زي ما هو (٤٧٨٢٧).",
-    "- كاتالوج الصور: العدد الصح ٦٠٦ صورة، والنص اللي بيقول ٦٤٦ اتصلح."
+    "بناء ٢٢٨٨: أسئلة أكتر",
+    "- بنك الدوريات: ٨٢٩ سؤال جديد (بطل ووصيف لكل موسم في ٧ دوريات، كل سؤال بمصدره).",
+    "- ٧٠٠ سؤال أفلام مصرية (٣٥٠ فيلم، سنة الإنتاج والمخرج).",
+    "- ١٦ مقطع صوت ميت اتشال من التطبيق.",
+    "- البنك بقى ٤٩٢٩٢ سؤال، بدون أي تكرار.",
+    "- حجم التطبيق نزل شوية (٩٩٬٨٥٦ بايت أقل من ٢٢٨٧) رغم زيادة الأسئلة."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2287/patch-2286-2287.hpatch",
-  "patchFrom": 2286,
-  "patchSize": 11154490,
-  "patchSha256": "9cd14642d1a255a00ebcbc434d575ec6eed6a35f0d688a8752a9671fc07352d0"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2288/patch-2287-2288.hpatch",
+  "patchFrom": 2287,
+  "patchSize": 11376286,
+  "patchSha256": "fc46ed143f228191c17bad4df2e44b50c43c44791a7253e05d47525012c51cbb"
 }
