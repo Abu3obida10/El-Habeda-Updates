@@ -1,17 +1,17 @@
 {
-  "versionCode": 2286,
-  "versionName": "1.12.203",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2286/habeda-2286-signed.apk",
-  "sha256": "dc27da231ca3e7f2be814d5bad8673fa143465978bd0aa98e4a252d34242a587",
+  "versionCode": 2287,
+  "versionName": "1.12.204",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2287/habeda-2287-signed.apk",
+  "sha256": "37851a3cc2dd699e7421200bd993e44494f0e9cd78f28201c4aac3b749ed4536",
   "size": 107777005,
   "changelog": [
-    "بناء ٢٢٨٦: حالة البروفايل",
-    "- لما تدوس «انشر الحالة» الفورم بيقفل فورًا وترجع لكارت العرض، بدل ما كان يستنى الشبكة ويفضل مفتوح.",
-    "- لو الحفظ على الجهاز فشل، الفورم بيرجع تاني والكلام اللي كتبته بيفضل جواه، ومفيش رسالة بتقول «اتحفظ» قبل ما يحصل فعلاً.",
-    "- مفيش أي تغيير في باقي الشاشات."
+    "بناء ٢٢٨٧: تصحيح إجابات الجنسية",
+    "- ٤٣ سؤال «ما جنسية اللاعب…؟» كانوا بيجاوبوا «مصر» على لاعبين مش مصريين (تونس، غانا، أنغولا، السنغال، الجزائر، ليبيا، البرازيل وغيرهم). الإجابات اتصلحت من بيانات اللاعبين نفسها، مش من بلد الدوري.",
+    "- اتأكدنا إن القاعدة اللي جوه التطبيق هي اللي فيها التصحيح: ٤٤ إجابة اتغيرت من «مصر» للجنسية الصح، وعدد الأسئلة زي ما هو (٤٧٨٢٧).",
+    "- كاتالوج الصور: العدد الصح ٦٠٦ صورة، والنص اللي بيقول ٦٤٦ اتصلح."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2286/patch-2285-2286.hpatch",
-  "patchFrom": 2285,
-  "patchSize": 6731823,
-  "patchSha256": "af38863c8fc9398cde5a8a67cdaf3b0e51b4b62bd75c0ecab7bb89d00d17450a"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2287/patch-2286-2287.hpatch",
+  "patchFrom": 2286,
+  "patchSize": 11154490,
+  "patchSha256": "9cd14642d1a255a00ebcbc434d575ec6eed6a35f0d688a8752a9671fc07352d0"
 }
