@@ -1,14 +1,14 @@
 {
-  "versionCode": 2299,
-  "versionName": "1.12.216",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2299/habeda-2299-signed.apk",
-  "sha256": "c6184f43ef2a4970dd6b77181447321e8886e0ad08d7de7707e9af067630e91a",
-  "size": 121441958,
+  "versionCode": 2300,
+  "versionName": "1.12.217",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2300/habeda-2300-signed.apk",
+  "sha256": "bed0d903174b9568401b538094f51eb7e3488d6be2b43f5179fb6fa4799b2042",
+  "size": 121376422,
   "changelog": [
-    "- زرار «في مشكلة»: أول ضغطة كانت بترمي خطأ والورقة مبتبانش. بقى بيفتح على شاشة التطبيق نفسها وبيشتغل من أي صفحة."
+    "- الرئيسية: شريط واحد تحت بدل اتنين — «المساعدة» و«في مشكلة» بقوا في نفس الشريط بارتفاع ٤٠، والفراغ الأبيض اللي كان تحت آخر صف في الشبكة اتشال."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2299/patch-2298-2299.hpatch",
-  "patchFrom": 2298,
-  "patchSize": 6812547,
-  "patchSha256": "a939abd790f972491adfb6cdcfc07a022e5278760268ac3c2837c8aaf2b24609"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2300/patch-2299-2300.hpatch",
+  "patchFrom": 2299,
+  "patchSize": 6811152,
+  "patchSha256": "f73fd9f67d89994877afac30d13e9144d62226e0dae10c76869af2b6258809b0"
 }
