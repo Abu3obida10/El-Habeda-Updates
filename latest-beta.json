@@ -1,14 +1,14 @@
 {
-  "versionCode": 2301,
-  "versionName": "1.12.218",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2301/habeda-2301-signed.apk",
-  "sha256": "f3041dc63055e742ee804463003797c4f51a055454802087673f20590540b299",
+  "versionCode": 2302,
+  "versionName": "1.12.219",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2302/habeda-2302-signed.apk",
+  "sha256": "c1492392ca4fa655128e878033a10dcd7277f97f4dc7ea0a9ea40e7a846b6195",
   "size": 121376422,
   "changelog": [
-    "- الهوم بيفتح من أول الصفحة: كان بيعتبر أول لحظة (والقايمة لسه فاضية) إنه «واصل لآخر الصفحة»، فأول ما المحتوى ييجي بينط لتحت."
+    "- جورنال وباقي التصميمات: الزرارين («المساعدة» و«في مشكلة») ثابتين تحت في كل التصميمات، والفراغ الميت اللي كان بينهم وبين شريط التابات اتشال (كان الـinset بيتحسب مرتين)."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2301/patch-2300-2301.hpatch",
-  "patchFrom": 2300,
-  "patchSize": 6811276,
-  "patchSha256": "b2841c7eb5be7d6dd84ea4e518b8af6fe2f14863a12041c828c1e4049bece853"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2302/patch-2301-2302.hpatch",
+  "patchFrom": 2301,
+  "patchSize": 6811130,
+  "patchSha256": "af3848850a527291b3e7f1c67836b84a5568e90acaba2aff6233785cb7776faa"
 }
