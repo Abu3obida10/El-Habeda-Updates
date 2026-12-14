@@ -1,14 +1,14 @@
 {
-  "versionCode": 2302,
-  "versionName": "1.12.219",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2302/habeda-2302-signed.apk",
-  "sha256": "c1492392ca4fa655128e878033a10dcd7277f97f4dc7ea0a9ea40e7a846b6195",
+  "versionCode": 2303,
+  "versionName": "1.12.220",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2303/habeda-2303-signed.apk",
+  "sha256": "56993f96ce039cd5c67eb6b4a96a30d36e18ff386eccafea47f80e6e8304130f",
   "size": 121376422,
   "changelog": [
-    "- جورنال وباقي التصميمات: الزرارين («المساعدة» و«في مشكلة») ثابتين تحت في كل التصميمات، والفراغ الميت اللي كان بينهم وبين شريط التابات اتشال (كان الـinset بيتحسب مرتين)."
+    "- جورنال: شريط التابات مبقى بيحجز شريط النظام مرتين، فالفراغ اللي كان بينه وبين الزرارين (٦٤ بكسل) بقى ١٦."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2302/patch-2301-2302.hpatch",
-  "patchFrom": 2301,
-  "patchSize": 6811130,
-  "patchSha256": "af3848850a527291b3e7f1c67836b84a5568e90acaba2aff6233785cb7776faa"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2303/patch-2302-2303.hpatch",
+  "patchFrom": 2302,
+  "patchSize": 6811064,
+  "patchSha256": "954aa4060ae841cfb3abefe61b22ad999d5492eac51c54ec6be3559017dac86d"
 }
