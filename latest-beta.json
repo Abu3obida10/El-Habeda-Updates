@@ -1,17 +1,16 @@
 {
-  "versionCode": 2291,
-  "versionName": "1.12.208",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2291/habeda-2291-signed.apk",
-  "sha256": "69c4782f3cf6d5515d06d0b5ceb08fc688cd3181c0987c0f0e4773c6d992b7d5",
-  "size": 121310886,
+  "versionCode": 2292,
+  "versionName": "1.12.209",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2292/habeda-2292-signed.apk",
+  "sha256": "b483c21c4f6e7046b5e0ef8f64dffb5a1ffcccaa9cb91cd2ab830fdd2945241f",
+  "size": 121376422,
   "changelog": [
-    "بناء ٢٢٩١: صور أكتر لكروت التمثيل",
-    "- كروت التمثيل اللي عليها صورة بقت ٩٧١ من ٣٤٣٥ (كانت ٩٢٧).",
-    "- ٤٢ صورة جديدة (أندية وملاعب ومطربين)، و٣ صور اتشالوا لأن الاسم كان مطبوع جوه الصورة — يعني الصورة كانت بتدي الإجابة.",
-    "- كل صورة معاها مصدرها وترخيصها، والفلتر بقى يرفض أي صورة فيها كتابة عربية."
+    "- «في مشكلة»: زرار صغير في كل شاشة، بيصوّر الشاشة ويعرضها لك قبل ما تتبعت، وتقدر تشيلها وتكمّل من غيرها — ومعاها آخر الأخطاء (من غير أي بيانات شخصية).",
+    "- استكمال المباراة: جولة «الجاسوس» بترجع زي ما كانت لو التطبيق اتقفل في نصها (الكلمة، الجواسيس، الطور، النقاط).",
+    "- تليمتري مجمّعة (اللعبة اللي اتفتحت والكارت اللي بيغلطوا فيه) للتقرير الأسبوعي — أرقام بس."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2291/patch-2290-2291.hpatch",
-  "patchFrom": 2290,
-  "patchSize": 8338917,
-  "patchSha256": "5fa1895f7b1a5f55fcb16134f35b339200abc2a06672978f527e82854a16a5c8"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2292/patch-2291-2292.hpatch",
+  "patchFrom": 2291,
+  "patchSize": 6805798,
+  "patchSha256": "8102cef90650a0d33d23fc9a9da221caa88d90394e53c8affac1f2236d7a5064"
 }
