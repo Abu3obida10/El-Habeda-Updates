@@ -1,14 +1,17 @@
 {
-  "versionCode": 2276,
-  "versionName": "1.12.222",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2276/habeda-2276-signed.apk",
-  "sha256": "34c61d93d198deac986e7f199ba5a6fe416f4567dd88dcf98e0e25029b392405",
+  "versionCode": 2277,
+  "versionName": "1.12.223",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2277/habeda-2277-signed.apk",
+  "sha256": "c6e16b84397e5ea72de8a790e9f8a6c80a884df7331bd9f10aa9bad1950e13eb",
   "size": 109448261,
   "changelog": [
-    "كارت التمثيل: اسم الممثل بقى غامق على الكارت الفاتح (كان أبيض على أبيض). وشريط «ابدأ التمثيل / رجوع للبطاقات» بقى جوه السكرول مش ملزوق تحت"
+    "• ١٨ شاشة: الباند بقى جوه السكرول، فمفيش صف بيتقطع تحت هيدر ثابت (الإنجازات، الشارات، المتصدرين، الحزم، الغرف، العرض، الأصوات، وغيرهم).",
+    "• زرار «التالي» في خطوة اختيار طريقة اللعب: الفيل المعطّل بقى باين على أرضية الخطوة (١.٩٨:١ مع الصفحة، واللابل ٩.٥:١).",
+    "• الكروت بقت مفصولة عن الصفحة بهيرلاين ≥١.٣:١ وظل خفيف، وأرضيات اللوكات رجعت زي الأصل.",
+    "• شاشة الأرقام: شارة «أسبوع كامل» بتتعدّ في نفس الزيارة اللي بتتاخد فيها."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2276/patch-2275-2276.hpatch",
-  "patchFrom": 2275,
-  "patchSize": 6702946,
-  "patchSha256": "9d99fc5b22b930f651ba072c5c1dc5208b4ca254cb5629b991eb414dad722dd1"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2277/patch-2276-2277.hpatch",
+  "patchFrom": 2276,
+  "patchSize": 6705679,
+  "patchSha256": "77deb2ed1e4f16088fe474ab0e871dca80e13b5ebaac7e5fa12fff650ef78b44"
 }
