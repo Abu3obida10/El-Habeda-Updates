@@ -1,18 +1,18 @@
 {
-  "versionCode": 2289,
-  "versionName": "1.12.206",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2289/habeda-2289-signed.apk",
-  "sha256": "b7ee75857acb700f81c70a6586d5b3b6249df5e30d9bfde6cd52fbaaa879cf00",
-  "size": 107677149,
+  "versionCode": 2290,
+  "versionName": "1.12.207",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2290/habeda-2290-signed.apk",
+  "sha256": "bac4f2fde21bb4a47f26547de76f92e8cd087698b955813e61326a2a62565cb5",
+  "size": 120041148,
   "changelog": [
-    "بناء ٢٢٨٩: الشريط العلوي والصفحات واللوك",
-    "- الشريط العلوي بيرجع بفليك لفوق في أي مكان في الصفحة، مش بس لما توصل لأولها.",
-    "- الصفحات اللي بتتفتح (عارض الحالة، البروفايل، تاب التحديثات، الكويز) بقت تتبع اللوك: لو غيّرت اللوك وهي مفتوحة بتتغيّر معاك بدل ما تفضل بألوان اللوك القديم.",
-    "- حالة البروفايل: فورم النشر بيقفل فورًا لما تدوس «انشر الحالة» بدل ما يستنى الشبكة، ولو الحفظ فشل بيرجع بالكلام اللي كتبته.",
-    "- على اللوك الفاتح: حبر شيب المستوى، وكروت النصيحة، وشارة «سؤال فلان»، وزرار المساعدة العايم بقوا من ألوان اللوك بدل ألوان ثابتة كانت بتطلع غامقة أو مش مقروءة."
+    "بناء ٢٢٩٠: صور أكتر لكروت التمثيل",
+    "- كروت التمثيل اللي عليها صورة بقت ٩٢٧ كارت من ٣٤٣٥ (كانت ٦٠٦).",
+    "- ٣١٩ صورة جديدة، و٢٨٠ صورة قديمة اتعملت من جديد بجودة أعلى (640×960).",
+    "- كل صورة معاها credit وترخيصها، ومفيش صورة واحدة مشتركة بين اسمين.",
+    "- ملاحظة: حجم التطبيق زاد حوالي ١٢ ميجا بسبب الصور."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2289/patch-2288-2289.hpatch",
-  "patchFrom": 2288,
-  "patchSize": 6729089,
-  "patchSha256": "ec18c6647b2f4bf2ceee08cf892a21e144ce754cd89cc6ac6ca8aeeb83fddbd7"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2290/patch-2289-2290.hpatch",
+  "patchFrom": 2289,
+  "patchSize": 23370815,
+  "patchSha256": "1c1ac58191cd5a14c4f8f17fbf123daffc00075c94ae757fbc895050aea7dd8e"
 }
