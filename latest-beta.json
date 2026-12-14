@@ -1,15 +1,14 @@
 {
-  "versionCode": 2295,
-  "versionName": "1.12.212",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2295/habeda-2295-signed.apk",
-  "sha256": "a9645da988a7d27244f9c86d516cf1b3d368cc343e796a3ee5c02c878a01be2b",
+  "versionCode": 2296,
+  "versionName": "1.12.213",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2296/habeda-2296-signed.apk",
+  "sha256": "fe4c493a60077de8d006aa01cb6f691d41a0c26ba14d9240c4034680b850a062",
   "size": 121376422,
   "changelog": [
-    "- اقتراح اسم اللاعب: الاسم المحفوظ بقى بيظهر لو المضيف كتبه من غير همزة (كان بيتشال على إنه «اتكتب خلاص»).",
-    "- إصلاحات في التستات اللي كانت بتشاور على كود قديم (النقاط، منع التكرار) — من غير أي تغيير في شكل اللعب."
+    "- الغرفة: لو الضيف دخل قبل ما المضيف يبدأ، الكارت مبقاش يفضل فاضي — رسالة بدء متأخرة كانت بتمسح السؤال اللي بيتقرا."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2295/patch-2294-2295.hpatch",
-  "patchFrom": 2294,
-  "patchSize": 6805977,
-  "patchSha256": "e6af77e76cfe998d8c6a3f7a157071a26c333fbc95e7b2b23bffa54abd6e2d2e"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2296/patch-2295-2296.hpatch",
+  "patchFrom": 2295,
+  "patchSize": 6806084,
+  "patchSha256": "f7738faea4d03ff0123844be9221ddbf2530f41b53beb09cb590288a3df4a6ac"
 }
