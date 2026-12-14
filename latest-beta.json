@@ -1,14 +1,14 @@
 {
-  "versionCode": 2300,
-  "versionName": "1.12.217",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2300/habeda-2300-signed.apk",
-  "sha256": "bed0d903174b9568401b538094f51eb7e3488d6be2b43f5179fb6fa4799b2042",
+  "versionCode": 2301,
+  "versionName": "1.12.218",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2301/habeda-2301-signed.apk",
+  "sha256": "f3041dc63055e742ee804463003797c4f51a055454802087673f20590540b299",
   "size": 121376422,
   "changelog": [
-    "- الرئيسية: شريط واحد تحت بدل اتنين — «المساعدة» و«في مشكلة» بقوا في نفس الشريط بارتفاع ٤٠، والفراغ الأبيض اللي كان تحت آخر صف في الشبكة اتشال."
+    "- الهوم بيفتح من أول الصفحة: كان بيعتبر أول لحظة (والقايمة لسه فاضية) إنه «واصل لآخر الصفحة»، فأول ما المحتوى ييجي بينط لتحت."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2300/patch-2299-2300.hpatch",
-  "patchFrom": 2299,
-  "patchSize": 6811152,
-  "patchSha256": "f73fd9f67d89994877afac30d13e9144d62226e0dae10c76869af2b6258809b0"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2301/patch-2300-2301.hpatch",
+  "patchFrom": 2300,
+  "patchSize": 6811276,
+  "patchSha256": "b2841c7eb5be7d6dd84ea4e518b8af6fe2f14863a12041c828c1e4049bece853"
 }
