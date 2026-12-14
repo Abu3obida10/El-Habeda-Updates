@@ -1,18 +1,17 @@
 {
-  "versionCode": 2290,
-  "versionName": "1.12.207",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2290/habeda-2290-signed.apk",
-  "sha256": "bac4f2fde21bb4a47f26547de76f92e8cd087698b955813e61326a2a62565cb5",
-  "size": 120041148,
+  "versionCode": 2291,
+  "versionName": "1.12.208",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2291/habeda-2291-signed.apk",
+  "sha256": "69c4782f3cf6d5515d06d0b5ceb08fc688cd3181c0987c0f0e4773c6d992b7d5",
+  "size": 121310886,
   "changelog": [
-    "بناء ٢٢٩٠: صور أكتر لكروت التمثيل",
-    "- كروت التمثيل اللي عليها صورة بقت ٩٢٧ كارت من ٣٤٣٥ (كانت ٦٠٦).",
-    "- ٣١٩ صورة جديدة، و٢٨٠ صورة قديمة اتعملت من جديد بجودة أعلى (640×960).",
-    "- كل صورة معاها credit وترخيصها، ومفيش صورة واحدة مشتركة بين اسمين.",
-    "- ملاحظة: حجم التطبيق زاد حوالي ١٢ ميجا بسبب الصور."
+    "بناء ٢٢٩١: صور أكتر لكروت التمثيل",
+    "- كروت التمثيل اللي عليها صورة بقت ٩٧١ من ٣٤٣٥ (كانت ٩٢٧).",
+    "- ٤٢ صورة جديدة (أندية وملاعب ومطربين)، و٣ صور اتشالوا لأن الاسم كان مطبوع جوه الصورة — يعني الصورة كانت بتدي الإجابة.",
+    "- كل صورة معاها مصدرها وترخيصها، والفلتر بقى يرفض أي صورة فيها كتابة عربية."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2290/patch-2289-2290.hpatch",
-  "patchFrom": 2289,
-  "patchSize": 23370815,
-  "patchSha256": "1c1ac58191cd5a14c4f8f17fbf123daffc00075c94ae757fbc895050aea7dd8e"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2291/patch-2290-2291.hpatch",
+  "patchFrom": 2290,
+  "patchSize": 8338917,
+  "patchSha256": "5fa1895f7b1a5f55fcb16134f35b339200abc2a06672978f527e82854a16a5c8"
 }
