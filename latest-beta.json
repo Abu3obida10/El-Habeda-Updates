@@ -1,14 +1,15 @@
 {
-  "versionCode": 2296,
-  "versionName": "1.12.213",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2296/habeda-2296-signed.apk",
-  "sha256": "fe4c493a60077de8d006aa01cb6f691d41a0c26ba14d9240c4034680b850a062",
+  "versionCode": 2297,
+  "versionName": "1.12.214",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2297/habeda-2297-signed.apk",
+  "sha256": "ab76aadc72fab41234ff516b6c308005ca747f2503096ed042b18f35c7f30408",
   "size": 121376422,
   "changelog": [
-    "- الغرفة: لو الضيف دخل قبل ما المضيف يبدأ، الكارت مبقاش يفضل فاضي — رسالة بدء متأخرة كانت بتمسح السؤال اللي بيتقرا."
+    "- شاشة نهاية الجولة بقت بتتحرك: مع ٤ أو ٦ فرق على شاشة صغيرة وخط كبير كان المحتوى بيتقطع (فايض ٥١٤ بكسل مع ٤ فرق).",
+    "- الجولات الخالصة بقت بتوصل للسيرفر فعلاً، يعني شاشة الأوسمة هتبدأ تتحرك بعد كل جولة."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2296/patch-2295-2296.hpatch",
-  "patchFrom": 2295,
-  "patchSize": 6806084,
-  "patchSha256": "f7738faea4d03ff0123844be9221ddbf2530f41b53beb09cb590288a3df4a6ac"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2297/patch-2296-2297.hpatch",
+  "patchFrom": 2296,
+  "patchSize": 6812402,
+  "patchSha256": "0348ec6cb29e279d3616c2b53fdc85dd52f8aeb5557e6f92e1f07ea12316f0f3"
 }
