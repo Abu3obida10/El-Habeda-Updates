@@ -1,17 +1,18 @@
 {
-  "versionCode": 2283,
-  "versionName": "1.12.200",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2283/habeda-2283-signed.apk",
-  "sha256": "039c9d1c07efc2273f4f4bc6cc965c47c026d890f05c274035a01305ecb8e1b8",
+  "versionCode": 2284,
+  "versionName": "1.12.201",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2284/habeda-2284-signed.apk",
+  "sha256": "5628a9cc402bea92deaf3d807460fb3078bd5c330f5d005ca845269f5ad73bb7",
   "size": 107777005,
   "changelog": [
-    "بناء ٢٢٨٣: التمثيل + ترحيل الباك + الحبر على الصفحة",
-    "- التمثيل: رسالة الخطأ وملاحظة السحب وملاحظة السرقة بقوا بحبر التصميم نفسه بدل برتقالي وكهرماني ثابتين (كانوا غير مقروئين على التصميمات الفاتحة).",
-    "- الباك: الأسئلة اللي نزّلها اللاعب بتفضل معاه بعد ترقية القاعدة.",
-    "- الألعاب الفردية والبيانات والتصميمات اللي في ٢٢٨٢."
+    "بناء ٢٢٨٤: التمثيل — كارت الطلب، ملاحظة السرقة، وحبر التصميم",
+    "- كارت الطلب على الموبايل: الشيب بيفتح الشيت، والشيت فيه الطلب والتأكيد، والبادج بيقول إن الطلب على الطاولة.",
+    "- ملاحظة «فلان سرق الدور، وبيلعب تاني» بقت بتظهر فعلاً (كانت بتتمسح في نفس اللحظة اللي بتتكتب فيها).",
+    "- رسالة الخطأ وملاحظات السحب والسرقة بقت بحبر التصميم نفسه (كانت برتقالي وكهرماني ثابتين وغير مقروءة على التصميمات الفاتحة).",
+    "- شيبس سباركل: الرقم المختار بقى مقروء على السبعة لوكات اللي كان مش مقروء عليها."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2283/patch-2282-2283.hpatch",
-  "patchFrom": 2282,
-  "patchSize": 6730899,
-  "patchSha256": "0e7fb1698ec9f998658d7d11411206c6c1492931f16766e770dfc39e3e074228"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2284/patch-2283-2284.hpatch",
+  "patchFrom": 2283,
+  "patchSize": 6731354,
+  "patchSha256": "4375e01b017a524f9d5ca4e4738344997ebba2c8a070abc17cc704862b4185f4"
 }
