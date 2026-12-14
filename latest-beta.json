@@ -1,15 +1,14 @@
 {
-  "versionCode": 2297,
-  "versionName": "1.12.214",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2297/habeda-2297-signed.apk",
-  "sha256": "ab76aadc72fab41234ff516b6c308005ca747f2503096ed042b18f35c7f30408",
-  "size": 121376422,
+  "versionCode": 2298,
+  "versionName": "1.12.215",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2298/habeda-2298-signed.apk",
+  "sha256": "ed8366fbd1a4fe36d9698abee279ac4207680502d0b2e0479423b66756b73d25",
+  "size": 121441958,
   "changelog": [
-    "- شاشة نهاية الجولة بقت بتتحرك: مع ٤ أو ٦ فرق على شاشة صغيرة وخط كبير كان المحتوى بيتقطع (فايض ٥١٤ بكسل مع ٤ فرق).",
-    "- الجولات الخالصة بقت بتوصل للسيرفر فعلاً، يعني شاشة الأوسمة هتبدأ تتحرك بعد كل جولة."
+    "- الغرف: لو السيرفر رد بخطأ من عنده، التطبيق بيحاول تاني مرتين (بعد ١.٥ ثانية وبعد ٤ ثواني) قبل ما يقول للاعب إن الغرف مش شغالة. لو الرد 4xx (كود غلط أو غرفة مش موجودة) مفيش إعادة محاولة."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2297/patch-2296-2297.hpatch",
-  "patchFrom": 2296,
-  "patchSize": 6812402,
-  "patchSha256": "0348ec6cb29e279d3616c2b53fdc85dd52f8aeb5557e6f92e1f07ea12316f0f3"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2298/patch-2297-2298.hpatch",
+  "patchFrom": 2297,
+  "patchSize": 6812634,
+  "patchSha256": "ac57cf803f4c311455c334d4b41e14f28253e001cde9d01d426b8d819b21a2b7"
 }
