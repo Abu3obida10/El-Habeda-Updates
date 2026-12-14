@@ -1,14 +1,15 @@
 {
-  "versionCode": 2224,
-  "versionName": "1.12.169",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2224/habeda-2224-signed.apk",
-  "sha256": "84788ed057452366473c9eff986a57ae3636e384b547bbe3946b1dd77959054a",
-  "size": 111709552,
+  "versionCode": 2285,
+  "versionName": "1.12.202",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2285/habeda-2285-signed.apk",
+  "sha256": "333e4cba9321b25cb189ee42b1f2fab2ef7d9f8c29e7d84d384ed327a35e7ec6",
+  "size": 107777005,
   "changelog": [
-    "أسئلة الأصحاب: اكتب سؤالك بإجابته واختياراته، بيتحفظ باسمك، وبيتلعب في الغرفة وعلى الموبايل بشارة «أسئلة فلان»",
-    "صور الكروت: ٦٠٦ صورة متأكدة إن اللي فيها هو صاحب الكارت، وكل صورة معاها نسبتها ورخصتها، وأي كارت من غير صورة حرة بيفضل أيقونة",
-    "الجوكر في الغرفة",
-    "الوضع السريع",
-    "كارت النتيجة"
-  ]
+    "التحديث بيوصّل اللعبة لآخر نسخة (1.12.202، بناء 2285) — كل اللي اتعمل في النسخ التجريبية اللي فاتت بقى في النسخة العامة.",
+    "أهم حاجة في البناء ده: رقم النسخة اللي التطبيق بيعرضه بقى مطابق للنسخة اللي بتنزلها فعلاً."
+  ],
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2285/patch-2284-2285.hpatch",
+  "patchFrom": 2284,
+  "patchSize": 6731426,
+  "patchSha256": "80aedc0d3c2ed4f25fb11b2307e425411224cac93681734fa22790db89cfea96"
 }
