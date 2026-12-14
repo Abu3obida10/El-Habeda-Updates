@@ -1,18 +1,17 @@
 {
-  "versionCode": 2284,
-  "versionName": "1.12.201",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2284/habeda-2284-signed.apk",
-  "sha256": "5628a9cc402bea92deaf3d807460fb3078bd5c330f5d005ca845269f5ad73bb7",
+  "versionCode": 2285,
+  "versionName": "1.12.202",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2285/habeda-2285-signed.apk",
+  "sha256": "333e4cba9321b25cb189ee42b1f2fab2ef7d9f8c29e7d84d384ed327a35e7ec6",
   "size": 107777005,
   "changelog": [
-    "بناء ٢٢٨٤: التمثيل — كارت الطلب، ملاحظة السرقة، وحبر التصميم",
-    "- كارت الطلب على الموبايل: الشيب بيفتح الشيت، والشيت فيه الطلب والتأكيد، والبادج بيقول إن الطلب على الطاولة.",
-    "- ملاحظة «فلان سرق الدور، وبيلعب تاني» بقت بتظهر فعلاً (كانت بتتمسح في نفس اللحظة اللي بتتكتب فيها).",
-    "- رسالة الخطأ وملاحظات السحب والسرقة بقت بحبر التصميم نفسه (كانت برتقالي وكهرماني ثابتين وغير مقروءة على التصميمات الفاتحة).",
-    "- شيبس سباركل: الرقم المختار بقى مقروء على السبعة لوكات اللي كان مش مقروء عليها."
+    "بناء ٢٢٨٥: تصحيح رقم النسخة اللي التطبيق بيعرضه",
+    "- نفس كود ٢٢٨٤ بالظبط، مفيش أي تغيير في اللعب.",
+    "- اللي اتصلح: نسخة التطبيق اللي بتظهر جوه اللعبة واللي بتتبعت في غرف اللعب بقت مطابقة للنسخة اللي بتحملها فعلاً (1.12.202 بناء 2285). قبل كده الملف اللي بيحدد النسخة كان متأخر عن النسخة الحقيقية، فالتطبيق كان ممكن يقول رقم غلط.",
+    "- مفيش أي تغيير في شكل أو سلوك أي شاشة."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2284/patch-2283-2284.hpatch",
-  "patchFrom": 2283,
-  "patchSize": 6731354,
-  "patchSha256": "4375e01b017a524f9d5ca4e4738344997ebba2c8a070abc17cc704862b4185f4"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2285/patch-2284-2285.hpatch",
+  "patchFrom": 2284,
+  "patchSize": 6731426,
+  "patchSha256": "80aedc0d3c2ed4f25fb11b2307e425411224cac93681734fa22790db89cfea96"
 }
