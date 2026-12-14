@@ -1,17 +1,14 @@
 {
-  "versionCode": 2277,
-  "versionName": "1.12.223",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2277/habeda-2277-signed.apk",
-  "sha256": "c6e16b84397e5ea72de8a790e9f8a6c80a884df7331bd9f10aa9bad1950e13eb",
+  "versionCode": 2278,
+  "versionName": "1.12.224",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2278/habeda-2278-signed.apk",
+  "sha256": "4376e13a72c41b739ab032e5c3538f9d0c9e081afb7c0b72cc50e7419fb88130",
   "size": 109448261,
   "changelog": [
-    "• ١٨ شاشة: الباند بقى جوه السكرول، فمفيش صف بيتقطع تحت هيدر ثابت (الإنجازات، الشارات، المتصدرين، الحزم، الغرف، العرض، الأصوات، وغيرهم).",
-    "• زرار «التالي» في خطوة اختيار طريقة اللعب: الفيل المعطّل بقى باين على أرضية الخطوة (١.٩٨:١ مع الصفحة، واللابل ٩.٥:١).",
-    "• الكروت بقت مفصولة عن الصفحة بهيرلاين ≥١.٣:١ وظل خفيف، وأرضيات اللوكات رجعت زي الأصل.",
-    "• شاشة الأرقام: شارة «أسبوع كامل» بتتعدّ في نفس الزيارة اللي بتتاخد فيها."
+    "• زرار «التالي» المعطّل في خطوة اختيار طريقة اللعب: بقى باين على اللوك الفاتح وعلى الغامق (كان على الفاتح لونه قريب من الصفحة)."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2277/patch-2276-2277.hpatch",
-  "patchFrom": 2276,
-  "patchSize": 6705679,
-  "patchSha256": "77deb2ed1e4f16088fe474ab0e871dca80e13b5ebaac7e5fa12fff650ef78b44"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2278/patch-2277-2278.hpatch",
+  "patchFrom": 2277,
+  "patchSize": 6705646,
+  "patchSha256": "3dc90bd3723cf05490a680d783057907b7d8f1117eebed6aa6350d35a0295763"
 }
