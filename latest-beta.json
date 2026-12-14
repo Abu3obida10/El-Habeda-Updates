@@ -1,15 +1,15 @@
 {
-  "versionCode": 2294,
-  "versionName": "1.12.211",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2294/habeda-2294-signed.apk",
-  "sha256": "60107f7cb2d089e854061f16281b15e69c319edcfefc2b818c73eab2cf1ea607",
+  "versionCode": 2295,
+  "versionName": "1.12.212",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2295/habeda-2295-signed.apk",
+  "sha256": "a9645da988a7d27244f9c86d516cf1b3d368cc343e796a3ee5c02c878a01be2b",
   "size": 121376422,
   "changelog": [
-    "- إصلاح تقصيص شريط اللاعب في قايمة الغرف (كان بيفيض ٢ بكسل).",
-    "- اسم اللاعب مايتقطعش عند ٣ سطور، وعنوان خطوات الإعداد بيلف بدل ما يتقطع في المقاس الكبير."
+    "- اقتراح اسم اللاعب: الاسم المحفوظ بقى بيظهر لو المضيف كتبه من غير همزة (كان بيتشال على إنه «اتكتب خلاص»).",
+    "- إصلاحات في التستات اللي كانت بتشاور على كود قديم (النقاط، منع التكرار) — من غير أي تغيير في شكل اللعب."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2294/patch-2293-2294.hpatch",
-  "patchFrom": 2293,
-  "patchSize": 6805848,
-  "patchSha256": "31bc8c25ca373a26de4a252261c360cbc3ca85fb822aa13d622d1f624faf2b3e"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2295/patch-2294-2295.hpatch",
+  "patchFrom": 2294,
+  "patchSize": 6805977,
+  "patchSha256": "e6af77e76cfe998d8c6a3f7a157071a26c333fbc95e7b2b23bffa54abd6e2d2e"
 }
