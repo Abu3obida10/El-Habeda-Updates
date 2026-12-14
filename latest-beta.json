@@ -1,14 +1,16 @@
 {
-  "versionCode": 2278,
-  "versionName": "1.12.224",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2278/habeda-2278-signed.apk",
-  "sha256": "4376e13a72c41b739ab032e5c3538f9d0c9e081afb7c0b72cc50e7419fb88130",
+  "versionCode": 2280,
+  "versionName": "1.12.226",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2280/habeda-2280-signed.apk",
+  "sha256": "ceeaea353bb34fd67a91aa6ed874ce7ff6872774a717f02d66e357df94554eac",
   "size": 109448261,
   "changelog": [
-    "• زرار «التالي» المعطّل في خطوة اختيار طريقة اللعب: بقى باين على اللوك الفاتح وعلى الغامق (كان على الفاتح لونه قريب من الصفحة)."
+    "• مسرح التمثيل بقى يتبع لوك اللاعب: وش الكارت، حبره، شريط الأزرار، كارت السرقة، وكارت الطابو — كلهم من الثيم. حبر الاسم ≥٩.٧:١ على الوش في كل اللوكات، والوش مفصول عن أرضية المسرح ≥١.٣:١.",
+    "• باب المساعدة بقى آخر صف في الرئيسية بدل ما يعوم فوق الكروت (في ال٦ تصاميم).",
+    "• حد الكارت بقى على الكروت المرسومة بالإيد كمان: كارت اللاعب، بلاتة الغرفة، كارت نتيجة الفردي، وكارت «خمّن مين قال»."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2278/patch-2277-2278.hpatch",
-  "patchFrom": 2277,
-  "patchSize": 6705646,
-  "patchSha256": "3dc90bd3723cf05490a680d783057907b7d8f1117eebed6aa6350d35a0295763"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2280/patch-2279-2280.hpatch",
+  "patchFrom": 2279,
+  "patchSize": 6706773,
+  "patchSha256": "58b8abd888bf1ceb8f83bbc228f953ac8202c6f9ecb232c76c4297ffc702a52f"
 }
