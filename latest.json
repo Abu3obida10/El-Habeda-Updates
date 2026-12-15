@@ -1,19 +1,19 @@
 {
-  "versionCode": 2318,
-  "versionName": "1.12.235",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2318/habeda-2318-signed.apk",
-  "sha256": "4b4c49f619955d368a49ea408ec1ee4d89fde05bc487e4ef60042f7cc7eec328",
-  "size": 121441958,
+  "versionCode": 2326,
+  "versionName": "1.12.243",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2326/habeda-2326-signed.apk",
+  "sha256": "534cd3ff8b14b2d0b3e053b2d451e17652bf996c506dc8001d1f52d428107503",
+  "size": 121507494,
   "changelog": [
-    "بناء ٢٣١٨: غرفة أسرع وأثبت",
-    "- البث بقى فريم واحد للغرفة كلها بدل فريم لكل لاعب، فالغرفة بتستحمل لاعبين أكتر من غير تقطيع.",
-    "- الغرفة بتنضّف ذاكرتها لما النت يقطع، فمفيش تهنيج بعد رجوع الاتصال.",
-    "- عدّ الأصوات بقى أهدى، والنتيجة بتظهر في نفس اللحظة.",
-    "- نبضة الحضور بقت تتبعت لما يحصل تغيير بس، فالغرفة الهادية مش بتاكل نت.",
-    "- سقف اسم اللاعب بقى ٣٢ حرف."
+    "بناء ٢٣٢٦: الواي فاي رجع، وزرار المساعد باين",
+    "- اللاعبين على نفس الشبكة بيرجعوا يتربطوا تلقائي، وخروج الضيف من اللينك بيتأكد من المضيف قبل شيل المقعد.",
+    "- زرار «المساعد» رجع يترسم على الرئيسية تحت يمين فوق الكروت.",
+    "- شاشة الإعدادات: المسافات اتظبطت وسطر النسخة بقى مقروء.",
+    "- الغرفة: لو مفيش سؤال صالح المضيف بيقول له، وسقف الانتظار على الريلّي ٣ دقايق مع زرار «جرّب تاني».",
+    "- الغرفة بتنضّف نفسها لما الاتصال يقطع، والرجوع من غير تكرار إجابات."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2318/patch-2317-2318.hpatch",
-  "patchFrom": 2317,
-  "patchSize": 6842347,
-  "patchSha256": "9ae056c6f2af87d5cccc4534272376dd430e1dac54ad57d9f2c9d690663b1bc6"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2326/patch-2318-2326.hpatch",
+  "patchFrom": 2318,
+  "patchSize": 6860071,
+  "patchSha256": "86d0f61ad0344cf88ab13bc0de4242ab75d31b0ec8463031b28bbd5b83fa975c"
 }
