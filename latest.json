@@ -1,17 +1,20 @@
 {
-  "versionCode": 2291,
-  "versionName": "1.12.208",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2291/habeda-2291-signed.apk",
-  "sha256": "69c4782f3cf6d5515d06d0b5ceb08fc688cd3181c0987c0f0e4773c6d992b7d5",
-  "size": 121310886,
+  "versionCode": 2304,
+  "versionName": "1.12.221",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2304/habeda-2304-signed.apk",
+  "sha256": "112307db8b55111553f54c050312ed08936bf5ffc859fab1fe49815f38a3218f",
+  "size": 121441958,
   "changelog": [
-    "بناء ٢٢٩١: صور أكتر لكروت التمثيل",
-    "- كروت التمثيل اللي عليها صورة بقت ٩٧١ من ٣٤٣٥ (كانت ٩٢٧).",
-    "- ٤٢ صورة جديدة (أندية وملاعب ومطربين)، و٣ صور اتشالوا لأن الاسم كان مطبوع جوه الصورة — يعني الصورة كانت بتدي الإجابة.",
-    "- كل صورة معاها مصدرها وترخيصها، والفلتر بقى يرفض أي صورة فيها كتابة عربية."
+    "بناء ٢٣٠٤: زرار واحد عام في كل الشاشات، وإصلاحات الجولة",
+    "- زرار «المساعد» بقى زرار واحد عايم تحت خالص، من غير شريط تحته، و«في مشكلة» جواه.",
+    "- تحدي الهبيدة: «السؤال التالي» ثابت في الفوتر بعد الإجابة، مش تحت الشاشة.",
+    "- الكويز: شريحة «فيه اختيارات تحت» لما الاختيارات ما تدخلش الشاشة.",
+    "- شيب الحفظ في منتقي الدكات مايقولش «محفوظ» غير لما الحفظ ينجح.",
+    "- توست الغرفة مش بيغطي «نسخ الكود».",
+    "- ١٥ لون اتنقلوا على الپاليت، و٦ عيوب تراكب اتصلحوا، وكارت الكلمة الممنوعة بقى بلون اللوك."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2291/patch-2290-2291.hpatch",
-  "patchFrom": 2290,
-  "patchSize": 8338917,
-  "patchSha256": "5fa1895f7b1a5f55fcb16134f35b339200abc2a06672978f527e82854a16a5c8"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2304/patch-2303-2304.hpatch",
+  "patchFrom": 2303,
+  "patchSize": 6813795,
+  "patchSha256": "903bb8e9ef5a5fa4d7df8c711abbb20aaebb60ff551732a2eade72157a200fac"
 }
