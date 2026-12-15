@@ -1,19 +1,19 @@
 {
-  "versionCode": 2315,
-  "versionName": "1.12.232",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2315/habeda-2315-signed.apk",
-  "sha256": "9d076c1384a661f7c5a55c845b59107dc52d4aa7cff1a487c2630716f8ad7935",
+  "versionCode": 2318,
+  "versionName": "1.12.235",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2318/habeda-2318-signed.apk",
+  "sha256": "4b4c49f619955d368a49ea408ec1ee4d89fde05bc487e4ef60042f7cc7eec328",
   "size": 121441958,
   "changelog": [
-    "بناء ٢٣١٥: إصلاحات الغرفة",
-    "- إصلاح كراش كان بيقفل شاشة الغرفة عند اللاعيبة.",
-    "- الغرفة بتعيش لو النت قطع، وبتقفل بس لما المضيف يدوس «اطلع من الغرفة».",
-    "- الطرد بقى بيمنع المطرود فعلاً.",
-    "- الغرفة المحفوظة بتفتح بكود جديد وإعداداتها كاملة.",
-    "- رسايل أوضح: «الغرفة مليانة»، «اتطردت من الغرفة»، «المضيف مش موجود»."
+    "بناء ٢٣١٨: غرفة أسرع وأثبت",
+    "- البث بقى فريم واحد للغرفة كلها بدل فريم لكل لاعب، فالغرفة بتستحمل لاعبين أكتر من غير تقطيع.",
+    "- الغرفة بتنضّف ذاكرتها لما النت يقطع، فمفيش تهنيج بعد رجوع الاتصال.",
+    "- عدّ الأصوات بقى أهدى، والنتيجة بتظهر في نفس اللحظة.",
+    "- نبضة الحضور بقت تتبعت لما يحصل تغيير بس، فالغرفة الهادية مش بتاكل نت.",
+    "- سقف اسم اللاعب بقى ٣٢ حرف."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2315/patch-2314-2315.hpatch",
-  "patchFrom": 2314,
-  "patchSize": 6827179,
-  "patchSha256": "fc764f556922395f06096f64e82f70d9ea229912a86228bfdf3d61c38ab9abd6"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2318/patch-2317-2318.hpatch",
+  "patchFrom": 2317,
+  "patchSize": 6842347,
+  "patchSha256": "9ae056c6f2af87d5cccc4534272376dd430e1dac54ad57d9f2c9d690663b1bc6"
 }
