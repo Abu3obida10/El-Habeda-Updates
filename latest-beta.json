@@ -1,14 +1,20 @@
 {
-  "versionCode": 2303,
-  "versionName": "1.12.220",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2303/habeda-2303-signed.apk",
-  "sha256": "56993f96ce039cd5c67eb6b4a96a30d36e18ff386eccafea47f80e6e8304130f",
-  "size": 121376422,
+  "versionCode": 2304,
+  "versionName": "1.12.221",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2304/habeda-2304-signed.apk",
+  "sha256": "112307db8b55111553f54c050312ed08936bf5ffc859fab1fe49815f38a3218f",
+  "size": 121441958,
   "changelog": [
-    "- جورنال: شريط التابات مبقى بيحجز شريط النظام مرتين، فالفراغ اللي كان بينه وبين الزرارين (٦٤ بكسل) بقى ١٦."
+    "- زرار واحد عام «المساعد» تحت خالص، عايم فوق المحتوى، من غير أي شريط تحته. «في مشكلة» بقى جواه.",
+    "- تحدي الهبيدة: «السؤال التالي» في الفوتر الثابت بعد الإجابة، مش تحت الشاشة.",
+    "- الكويز: شريحة «فيه اختيارات تحت» لما الأربعة ما يدخلوش الشاشة.",
+    "- شيب الحفظ في منتقي الدكات مايقولش «محفوظ» غير لما الحفظ ينجح فعلاً.",
+    "- توست الغرفة اتنقل فوق، مش بيغطي «نسخ الكود».",
+    "- ١٥ لون من الـ١٧ على الپاليت، و٦ عيوب تراكب (اسم الدكة، عنوان الغرفة، عدّاد الترتيب، كود الغرفة).",
+    "- كارت الكلمة الممنوعة بقى بلون اللوك بدل الوردي الثابت."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2303/patch-2302-2303.hpatch",
-  "patchFrom": 2302,
-  "patchSize": 6811064,
-  "patchSha256": "954aa4060ae841cfb3abefe61b22ad999d5492eac51c54ec6be3559017dac86d"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2304/patch-2303-2304.hpatch",
+  "patchFrom": 2303,
+  "patchSize": 6813795,
+  "patchSha256": "903bb8e9ef5a5fa4d7df8c711abbb20aaebb60ff551732a2eade72157a200fac"
 }
