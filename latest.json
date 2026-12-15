@@ -1,20 +1,19 @@
 {
-  "versionCode": 2314,
-  "versionName": "1.12.231",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2314/habeda-2314-signed.apk",
-  "sha256": "1ed1ea2687a44703eddfc93aef3081ed23ee6c1bed39b9d98f2f1591acf3e2ce",
+  "versionCode": 2315,
+  "versionName": "1.12.232",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2315/habeda-2315-signed.apk",
+  "sha256": "9d076c1384a661f7c5a55c845b59107dc52d4aa7cff1a487c2630716f8ad7935",
   "size": 121441958,
   "changelog": [
-    "بناء ٢٣١٤: إصلاحات الغرفة",
-    "- الخروج من الغرفة بيقفلها ويمسحها خالص، واللعيبة اللي جواها بيطلعوا برسالة واضحة.",
-    "- غرفك المحفوظة بقت فوق، والضغط عليها بيفتح غرفة جديدة بكود جديد وإنت مضيف على طول.",
-    "- مفيش إشعار «فلان دخل غرفتك» لما يكون هو صاحب الغرفة.",
-    "- الغرفة الفاضية اتملت ومفيش فراغ تحت المقاعد.",
-    "- رسالة الكود الغلط بقت واضحة بدل «مش قادر أوصل لسيرفر الغرف».",
-    "- الأوسمة بقت بتتحفظ في البروفايل."
+    "بناء ٢٣١٥: إصلاحات الغرفة",
+    "- إصلاح كراش كان بيقفل شاشة الغرفة عند اللاعيبة.",
+    "- الغرفة بتعيش لو النت قطع، وبتقفل بس لما المضيف يدوس «اطلع من الغرفة».",
+    "- الطرد بقى بيمنع المطرود فعلاً.",
+    "- الغرفة المحفوظة بتفتح بكود جديد وإعداداتها كاملة.",
+    "- رسايل أوضح: «الغرفة مليانة»، «اتطردت من الغرفة»، «المضيف مش موجود»."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2314/patch-2312-2314.hpatch",
-  "patchFrom": 2312,
-  "patchSize": 6826073,
-  "patchSha256": "164ad57a3a224aa30d0afd11a92016199d2154741db6ac9782e1ccf06cf60fa3"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2315/patch-2314-2315.hpatch",
+  "patchFrom": 2314,
+  "patchSize": 6827179,
+  "patchSha256": "fc764f556922395f06096f64e82f70d9ea229912a86228bfdf3d61c38ab9abd6"
 }
