@@ -12,5 +12,9 @@
     "- شريط المكالمة في الغرفة بقى سطر واحد ثابت، وقائمة الغرف اتظبطت.",
     "- ألوان أغمق وأوضح ومساحات أنضف، وزرار «المساعد» في الرئيسية بس ومابيغطيش الكروت.",
     "- إصلاح كراش زرار «عندي مشكلة»."
-  ]
+  ],
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2312/patch-2304-2312.hpatch",
+  "patchFrom": 2304,
+  "patchSize": 6819243,
+  "patchSha256": "2be001bed18dc0e42d0046d396630cdefe6fbd04c644af1c829c2e5b5da0d592"
 }
