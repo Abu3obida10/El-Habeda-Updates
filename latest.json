@@ -1,19 +1,17 @@
 {
-  "versionCode": 2326,
-  "versionName": "1.12.243",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2326/habeda-2326-signed.apk",
-  "sha256": "534cd3ff8b14b2d0b3e053b2d451e17652bf996c506dc8001d1f52d428107503",
+  "versionCode": 2327,
+  "versionName": "1.12.244",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2327/habeda-2327-signed.apk",
+  "sha256": "75b426b6723b9a229661595d81b429c7ad8b93ba787f4d55f330e050fce5ec48",
   "size": 121507494,
   "changelog": [
-    "بناء ٢٣٢٦: الواي فاي رجع، وزرار المساعد باين",
-    "- اللاعبين على نفس الشبكة بيرجعوا يتربطوا تلقائي، وخروج الضيف من اللينك بيتأكد من المضيف قبل شيل المقعد.",
-    "- زرار «المساعد» رجع يترسم على الرئيسية تحت يمين فوق الكروت.",
-    "- شاشة الإعدادات: المسافات اتظبطت وسطر النسخة بقى مقروء.",
-    "- الغرفة: لو مفيش سؤال صالح المضيف بيقول له، وسقف الانتظار على الريلّي ٣ دقايق مع زرار «جرّب تاني».",
-    "- الغرفة بتنضّف نفسها لما الاتصال يقطع، والرجوع من غير تكرار إجابات."
+    "بناء ٢٣٢٧: رسالة أوضح لما السيرفر يبقى مشغول",
+    "- لما سيرفر الغرف يرد 503 (مشغول أو تعدّى حد القراءة اليومي)، الشاشة بتقول «السيرفر مشغول دلوقتي. جرّب تاني بعد شوية.» بدل ما تلوم نتك.",
+    "- تاب «الأخيرة» في الشريط السفلي بقى من غير كود الغرفة بين قوسين.",
+    "- كل اللي في ٢٣٢٦ زي ما هو: ربط الواي فاي، وزرار المساعد على الرئيسية."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2326/patch-2318-2326.hpatch",
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2327/patch-2318-2327.hpatch",
   "patchFrom": 2318,
-  "patchSize": 6860071,
-  "patchSha256": "86d0f61ad0344cf88ab13bc0de4242ab75d31b0ec8463031b28bbd5b83fa975c"
+  "patchSize": 6860415,
+  "patchSha256": "5f1bd836c7e9ed8de9ba4f18775cc59070b2c970164a8fa0004867618046f138"
 }
