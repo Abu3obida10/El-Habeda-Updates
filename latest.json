@@ -1,17 +1,17 @@
 {
-  "versionCode": 2342,
-  "versionName": "1.12.260",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2342/habeda-2342-signed.apk",
-  "sha256": "104ec004c71832c631e27b0dde2f85897c32f75a05b7fef9da654730c714a09c",
+  "versionCode": 2343,
+  "versionName": "1.12.261",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2343/habeda-2343-signed.apk",
+  "sha256": "e548149573695c89ec31bc8b0265981288d62d584769026e6272113086dda566",
   "size": 123223445,
   "changelog": [
-    "بناء ٢٣٤٢: الغرفة بتفضل عايشة لما تبدّل التطبيق وترجع — الكود واللاعبين في مكانهم.",
-    "- لو الغرفة اتقفلت خلاص وأنت بره، بقى فيه زرار «اعمل غرفة جديدة» بدل ما ترجع للرئيسية.",
-    "- بناء الجولة بقى بيوريك هو واقف فين، ولو طال فيه «جرّب تاني» بيلغي المحاولة اللي بتعلّق.",
-    "التحديث من ٢٣٤١: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٤٣: «عندك كود من صاحبك؟ ادخل غرفة» بقى جوه الصفحة تحت اسمك، مش فوق شريط التليفون.",
+    "- الهيدر رجع مكانه: مفيش باند أسود على الاسم، ولا نص تحت الساعة.",
+    "- الغرفة بتفضل عايشة لما تبدّل التطبيق وترجع — الكود واللاعبين في مكانهم.",
+    "التحديث من ٢٣٤٢: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2342/patch-2341-2342.hpatch",
-  "patchFrom": 2341,
-  "patchSize": 6421336,
-  "patchSha256": "7e7cc56e8586719f1c837062c79a060893dd2277d417076ff741be389bace9a2"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2343/patch-2342-2343.hpatch",
+  "patchFrom": 2342,
+  "patchSize": 6422953,
+  "patchSha256": "63ecb0bd69e430652c5c5ef61b76094e8c9a6b49121091e369eb991b4ef47dee"
 }
