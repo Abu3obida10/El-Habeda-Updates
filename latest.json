@@ -1,18 +1,17 @@
 {
-  "versionCode": 2338,
-  "versionName": "1.12.256",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2338/habeda-2338-signed.apk",
-  "sha256": "37a1b8e6d98d79e77503f2285e57e0a84783a7fbca9b5e22dd2edc318a11b834",
+  "versionCode": 2339,
+  "versionName": "1.12.257",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2339/habeda-2339-signed.apk",
+  "sha256": "e3795baff518ffed1876afbf4372498ea619c7bc618dfdfd35c39ef648d2481e",
   "size": 123157881,
   "changelog": [
-    "بناء ٢٣٣٨: نصوص صفحة حسابي بقت تبان كاملة على أصغر شاشة، والرسالة بتقول أسماء الأزرار اللي على الشاشة.",
-    "- الأبواب في «حسابي» كانت أوصافها بتتقص بـ«…» على شاشة صغيرة وخط كبير — بقت تلف وتاخد سطرين، والأبواب بتبقى باب واحد في السطر لما الخط يكبر.",
-    "- رقم نقاط الموسم كان بيطلع بره الكارت وياخد «نقطة موسم» معاه — بقى يصغر جوه الكارت.",
-    "- رسالة الدعوة بقت تقول «معاك كود؟ اكتبه» و«ادخل» زي ما هما مكتوبين على الشاشة.",
-    "التحديث من ٢٣٣٧: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٣٩: أول شاشة بقى فيها باب الغرفة وسطر الضيف.",
+    "- فوق القائمة شريط «عندك كود من صاحبك؟ ادخل غرفة» — بيفتح شاشة الغرفة على خانة الكود على طول، مش محتاج تدور عليها.",
+    "- وتحت الاسم: «تقدر تلعب على طول من غير حساب» — للاعب اللي لسه مسجّلش.",
+    "التحديث من ٢٣٣٨: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2338/patch-2337-2338.hpatch",
-  "patchFrom": 2337,
-  "patchSize": 6415603,
-  "patchSha256": "1b71c0ac77be1a43fe1274308b790755e75955bb907a39ce9dd74ac7ed9418c8"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2339/patch-2338-2339.hpatch",
+  "patchFrom": 2338,
+  "patchSize": 6416873,
+  "patchSha256": "78c2987a7aa5fe4266211d620b61c5937acfaef7fc11bfc84f9ab5805c987bd2"
 }
