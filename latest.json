@@ -1,20 +1,18 @@
 {
-  "versionCode": 2332,
-  "versionName": "1.12.250",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2332/habeda-2332-signed.apk",
-  "sha256": "de1c6ef880823cf05f29650f8287ad26581acf999884939cc38b17cfe7e70542",
+  "versionCode": 2333,
+  "versionName": "1.12.251",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2333/habeda-2333-signed.apk",
+  "sha256": "9794486b19e0269d7c7d5ef9fd927e3cc0b6754f68a7036f9bd332cebd99a0b0",
   "size": 123156705,
   "changelog": [
-    "بناء ٢٣٣٢: الحركة بقت أسرع، وإصلاحين في دخول الغرفة.",
-    "- كشف الإجابة بقى ٣٠٠ms بدل ٤٢٠.",
-    "- «قلّل الحركة» بقى بيمنع حركة شريط النتيجة كمان، وكان لسه بيتحرك.",
-    "- فتح كارت إعدادات الغرفة بقى ٢٦٠ms، وفوري لما الحركة مقفولة.",
-    "- لو خرجت من شاشة الغرفة قبل ما الدخول يخلص، التطبيق مش بيقع بعدها.",
-    "- في وضع الأونلاين رسالة الفشل مبقتش تقول «اتأكد من الشبكة والـIP» — بقيت بتقول النت والكود.",
-    "التحديث من ٢٣٣١: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٣٣: ابعت دعوة بضغطة، وشوف أرقامك.",
+    "- «ابعت دعوة» في لوبي الغرفة: دوسة واحدة بتفتح واتساب/تليجرام ومعاها الكود واللينك جاهزين.",
+    "- صفحة حسابك بقى فيها عدد إجاباتك الصح، وأكتر لعبة بتلعبها.",
+    "- «حسابي» مبقتش تكتب نفس الرقم مرتين بلافتين مختلفين (النقاط ونقط، الجولات ومباريات).",
+    "التحديث من ٢٣٣٢: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2332/patch-2331-2332.hpatch",
-  "patchFrom": 2331,
-  "patchSize": 6404209,
-  "patchSha256": "408bea5889f32325686d8d7670073b78ffb72fabffe32861c867eb7a5f966102"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2333/patch-2332-2333.hpatch",
+  "patchFrom": 2332,
+  "patchSize": 6404147,
+  "patchSha256": "a32b2c04982e8ad4adcb3252ea657644bfcba4c9d7a7f81aabff685873bd7372"
 }
