@@ -1,18 +1,17 @@
 {
-  "versionCode": 2340,
-  "versionName": "1.12.258",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2340/habeda-2340-signed.apk",
-  "sha256": "7bab1e496b0cb63651a949ad68d9f60c7f8c12ff23a2fe179fa9e414a5008381",
+  "versionCode": 2341,
+  "versionName": "1.12.259",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2341/habeda-2341-signed.apk",
+  "sha256": "95ffffcf5308e5220e07f7adfcd59038e7c77a15c4e440d02ec524407842be0b",
   "size": 123157909,
   "changelog": [
-    "بناء ٢٣٤٠: اللينك بقى يوصّل الكود للغرفة حتى لو التطبيق كان مقفول.",
-    "- لو اللعبة فتحت من لينك وهي مقفولة، الكود بيستنى لحد ما شاشة الغرفة تفتح — قبل كده كان ممكن يضيع والتطبيق يفتح على الرئيسية.",
-    "- لينك الدعوة بيشتغل من السيرفر الاحتياطي كمان، مش الأساسي بس.",
-    "- في «سباق الغرفة»: مفيش «غرف شغالة دلوقتي» في وضع «نفس الشبكة» — كانت بتظهر فوق سطر بيقول العكس.",
-    "التحديث من ٢٣٣٩: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٤١: التطبيق بقى يقولنا هو بيعلّق فين لما يبدأ جولة.",
+    "- لو تجهيز الجولة خد وقت طويل، التقرير بيبعت الخطوة اللي وقف عندها والوقت — عشان نصلّح السبب مش نزوّد الوقت.",
+    "- أرقام عربية في التوب ١٠ والهاي/لو وعدّاد أنواع الأسئلة: «الأهلي (٤٥)» بدل «الأهلي (45)».",
+    "التحديث من ٢٣٤٠: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2340/patch-2339-2340.hpatch",
-  "patchFrom": 2339,
-  "patchSize": 6417526,
-  "patchSha256": "fef3ab0a4dad7a73817b74790f7d11d91a07a7881df55db8b4886674c8ef4a51"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2341/patch-2340-2341.hpatch",
+  "patchFrom": 2340,
+  "patchSize": 6418382,
+  "patchSha256": "16c85cb98c63125f4211c996d7ddde013dc0801e1cdfebdcce4c51283d46457e"
 }
