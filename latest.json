@@ -1,17 +1,18 @@
 {
-  "versionCode": 2343,
-  "versionName": "1.12.261",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2343/habeda-2343-signed.apk",
-  "sha256": "e548149573695c89ec31bc8b0265981288d62d584769026e6272113086dda566",
+  "versionCode": 2344,
+  "versionName": "1.12.262",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2344/habeda-2344-signed.apk",
+  "sha256": "a1643f1cf38e651a90bc82c58836df837e2a1b377a50e283904929b71e09eca1",
   "size": 123223445,
   "changelog": [
-    "بناء ٢٣٤٣: «عندك كود من صاحبك؟ ادخل غرفة» بقى جوه الصفحة تحت اسمك، مش فوق شريط التليفون.",
-    "- الهيدر رجع مكانه: مفيش باند أسود على الاسم، ولا نص تحت الساعة.",
-    "- الغرفة بتفضل عايشة لما تبدّل التطبيق وترجع — الكود واللاعبين في مكانهم.",
-    "التحديث من ٢٣٤٢: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٤٤: اللوبي بقى يوريك مين معاك في الغرفة وزر «ابدأ» فوق قايمة الألعاب.",
+    "- المضيف شايف «جاوب ٢ من ٣» جنب الساعة، وتيك على اسم كل واحد جاوب.",
+    "- عدد اللاعبين بقى «٣ لاعبين» بدل «٣ من ١٠٠»، وIP التليفون مش بيظهر في الغرفة.",
+    "- «عندك كود من صاحبك؟» رجع جوه الصفحة تحت اسمك، والهيدر زي ما كان.",
+    "التحديث من ٢٣٤٣: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2343/patch-2342-2343.hpatch",
-  "patchFrom": 2342,
-  "patchSize": 6422953,
-  "patchSha256": "63ecb0bd69e430652c5c5ef61b76094e8c9a6b49121091e369eb991b4ef47dee"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2344/patch-2343-2344.hpatch",
+  "patchFrom": 2343,
+  "patchSize": 6423874,
+  "patchSha256": "cf88f87e55aaa292f3bf380e94edbc2d1eba071fe37e96ee45ed96f792d42d4f"
 }
