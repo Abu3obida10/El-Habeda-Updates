@@ -1,17 +1,18 @@
 {
-  "versionCode": 2337,
-  "versionName": "1.12.255",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2337/habeda-2337-signed.apk",
-  "sha256": "29facebacab0cdd3f2a773fbaee252fb1ce1f925afc69fd80f39d9e3380dc56c",
+  "versionCode": 2338,
+  "versionName": "1.12.256",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2338/habeda-2338-signed.apk",
+  "sha256": "37a1b8e6d98d79e77503f2285e57e0a84783a7fbca9b5e22dd2edc318a11b834",
   "size": 123157881,
   "changelog": [
-    "بناء ٢٣٣٧: لينك الدعوة بقى يفتح الغرفة على طول.",
-    "- صاحبك لما يدوس على اللينك، اللعبة بتفتح على الغرفة نفسها — مش صفحة بتقوله افتح اللعبة واكتب الكود بإيدك.",
-    "- ولو اللينك فتح المتصفح عند حد، الكود لسه في الرسالة ومكتوب زي الأول.",
-    "التحديث من ٢٣٣٦: ٩ ميجا بدل ١٢٣."
+    "بناء ٢٣٣٨: نصوص صفحة حسابي بقت تبان كاملة على أصغر شاشة، والرسالة بتقول أسماء الأزرار اللي على الشاشة.",
+    "- الأبواب في «حسابي» كانت أوصافها بتتقص بـ«…» على شاشة صغيرة وخط كبير — بقت تلف وتاخد سطرين، والأبواب بتبقى باب واحد في السطر لما الخط يكبر.",
+    "- رقم نقاط الموسم كان بيطلع بره الكارت وياخد «نقطة موسم» معاه — بقى يصغر جوه الكارت.",
+    "- رسالة الدعوة بقت تقول «معاك كود؟ اكتبه» و«ادخل» زي ما هما مكتوبين على الشاشة.",
+    "التحديث من ٢٣٣٧: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2337/patch-2336-2337.hpatch",
-  "patchFrom": 2336,
-  "patchSize": 9350277,
-  "patchSha256": "c896927a9ff565ed640eb3a03949b00446ce71037db2e15c1371be17cbb780b5"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2338/patch-2337-2338.hpatch",
+  "patchFrom": 2337,
+  "patchSize": 6415603,
+  "patchSha256": "1b71c0ac77be1a43fe1274308b790755e75955bb907a39ce9dd74ac7ed9418c8"
 }
