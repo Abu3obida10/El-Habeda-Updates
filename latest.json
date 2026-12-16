@@ -1,17 +1,17 @@
 {
-  "versionCode": 2336,
-  "versionName": "1.12.254",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2336/habeda-2336-signed.apk",
-  "sha256": "88df7230d8d1bd3806383234a16356b5eadb0e7d56a7a2eb11f9feaccd1561ee",
-  "size": 123156705,
+  "versionCode": 2337,
+  "versionName": "1.12.255",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2337/habeda-2337-signed.apk",
+  "sha256": "29facebacab0cdd3f2a773fbaee252fb1ce1f925afc69fd80f39d9e3380dc56c",
+  "size": 123157881,
   "changelog": [
-    "بناء ٢٣٣٦: التطبيق بقى يقيس وقته بنفسه.",
-    "- بقى بيسجّل كام مللي بياخد من أول ما تفتحه لحد أول شاشة، ولحد ما البلاطات تبقى جاهزة للدوس — على موبايلك إنت، مش على جهاز تجارب.",
-    "- الرقمين بيروحوا مع تقرير الأسبوع، عشان نعرف نصلّح اللي بطيء فعلاً بدل ما نخمّن.",
-    "التحديث من ٢٣٣٥: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٣٧: لينك الدعوة بقى يفتح الغرفة على طول.",
+    "- صاحبك لما يدوس على اللينك، اللعبة بتفتح على الغرفة نفسها — مش صفحة بتقوله افتح اللعبة واكتب الكود بإيدك.",
+    "- ولو اللينك فتح المتصفح عند حد، الكود لسه في الرسالة ومكتوب زي الأول.",
+    "التحديث من ٢٣٣٦: ٩ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2336/patch-2335-2336.hpatch",
-  "patchFrom": 2335,
-  "patchSize": 6403474,
-  "patchSha256": "9f43738e80d50c98599da3a28b5dd4c81fc0630251ce75fe2e6f91a38f8c91e6"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2337/patch-2336-2337.hpatch",
+  "patchFrom": 2336,
+  "patchSize": 9350277,
+  "patchSha256": "c896927a9ff565ed640eb3a03949b00446ce71037db2e15c1371be17cbb780b5"
 }
