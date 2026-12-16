@@ -1,18 +1,16 @@
 {
-  "versionCode": 2333,
-  "versionName": "1.12.251",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2333/habeda-2333-signed.apk",
-  "sha256": "9794486b19e0269d7c7d5ef9fd927e3cc0b6754f68a7036f9bd332cebd99a0b0",
+  "versionCode": 2334,
+  "versionName": "1.12.252",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2334/habeda-2334-signed.apk",
+  "sha256": "c656c255be3ea902d0a6cb09af59bf75c5c3b94e2776bd4c3bf094cb03c98899",
   "size": 123156705,
   "changelog": [
-    "بناء ٢٣٣٣: ابعت دعوة بضغطة، وشوف أرقامك.",
-    "- «ابعت دعوة» في لوبي الغرفة: دوسة واحدة بتفتح واتساب/تليجرام ومعاها الكود واللينك جاهزين.",
-    "- صفحة حسابك بقى فيها عدد إجاباتك الصح، وأكتر لعبة بتلعبها.",
-    "- «حسابي» مبقتش تكتب نفس الرقم مرتين بلافتين مختلفين (النقاط ونقط، الجولات ومباريات).",
-    "التحديث من ٢٣٣٢: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٣٤: أرقامك بقى ليها باب.",
+    "- في «حسابي» لقيت باب «أرقامك» جنب «التحديثات»: إحصائياتك كاملة، ترتيب البيت، وتحديات الأسبوع في شاشة واحدة.",
+    "التحديث من ٢٣٣٣: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2333/patch-2332-2333.hpatch",
-  "patchFrom": 2332,
-  "patchSize": 6404147,
-  "patchSha256": "a32b2c04982e8ad4adcb3252ea657644bfcba4c9d7a7f81aabff685873bd7372"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2334/patch-2333-2334.hpatch",
+  "patchFrom": 2333,
+  "patchSize": 6404479,
+  "patchSha256": "9831d7585a7dd5c6fb8e48aed655b68ad2b0551acb871ccbc417ebef9af34fa2"
 }
