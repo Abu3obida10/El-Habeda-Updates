@@ -13,5 +13,9 @@
     "- «قلّل الحركة» بقى بيوقف الحركة في كل الشاشات اللي فيها أنيميشن.",
     "- الألعاب الأربعة بتسجّل الغلط لو حصل، والتقرير بيقول النسخة.",
     "- تحسينات اللغة والتحديث."
-  ]
+  ],
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2331/patch-2330-2331.hpatch",
+  "patchFrom": 2330,
+  "patchSize": 6403093,
+  "patchSha256": "71459aaae9e5cfa7d3bd523e9aaa55ea3dceaffd6896dd41e2ab82001040b70a"
 }
