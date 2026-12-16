@@ -1,16 +1,17 @@
 {
-  "versionCode": 2335,
-  "versionName": "1.12.253",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2335/habeda-2335-signed.apk",
-  "sha256": "cea2d64e382e3fda988d825e3b61451c1f68a6c41da30b2a37d01b8f1614c4ca",
+  "versionCode": 2336,
+  "versionName": "1.12.254",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2336/habeda-2336-signed.apk",
+  "sha256": "88df7230d8d1bd3806383234a16356b5eadb0e7d56a7a2eb11f9feaccd1561ee",
   "size": 123156705,
   "changelog": [
-    "بناء ٢٣٣٥: سويتش الروابط بقى يقول الحقيقة.",
-    "- لما تفتح «أظهر روابطي للاعبين التانيين» السطر تحته بقى يقول إنها مفتوحة، بدل ما يفضل يقول «مقفول».",
-    "التحديث من ٢٣٣٤: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٣٦: التطبيق بقى يقيس وقته بنفسه.",
+    "- بقى بيسجّل كام مللي بياخد من أول ما تفتحه لحد أول شاشة، ولحد ما البلاطات تبقى جاهزة للدوس — على موبايلك إنت، مش على جهاز تجارب.",
+    "- الرقمين بيروحوا مع تقرير الأسبوع، عشان نعرف نصلّح اللي بطيء فعلاً بدل ما نخمّن.",
+    "التحديث من ٢٣٣٥: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2335/patch-2334-2335.hpatch",
-  "patchFrom": 2334,
-  "patchSize": 6404668,
-  "patchSha256": "0df41484fe2c836437185dc80e6924b4f589d3f51e0b062bb7aff8853fdaf7ee"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2336/patch-2335-2336.hpatch",
+  "patchFrom": 2335,
+  "patchSize": 6403474,
+  "patchSha256": "9f43738e80d50c98599da3a28b5dd4c81fc0630251ce75fe2e6f91a38f8c91e6"
 }
