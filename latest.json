@@ -1,16 +1,16 @@
 {
-  "versionCode": 2334,
-  "versionName": "1.12.252",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2334/habeda-2334-signed.apk",
-  "sha256": "c656c255be3ea902d0a6cb09af59bf75c5c3b94e2776bd4c3bf094cb03c98899",
+  "versionCode": 2335,
+  "versionName": "1.12.253",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2335/habeda-2335-signed.apk",
+  "sha256": "cea2d64e382e3fda988d825e3b61451c1f68a6c41da30b2a37d01b8f1614c4ca",
   "size": 123156705,
   "changelog": [
-    "بناء ٢٣٣٤: أرقامك بقى ليها باب.",
-    "- في «حسابي» لقيت باب «أرقامك» جنب «التحديثات»: إحصائياتك كاملة، ترتيب البيت، وتحديات الأسبوع في شاشة واحدة.",
-    "التحديث من ٢٣٣٣: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٣٥: سويتش الروابط بقى يقول الحقيقة.",
+    "- لما تفتح «أظهر روابطي للاعبين التانيين» السطر تحته بقى يقول إنها مفتوحة، بدل ما يفضل يقول «مقفول».",
+    "التحديث من ٢٣٣٤: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2334/patch-2333-2334.hpatch",
-  "patchFrom": 2333,
-  "patchSize": 6404479,
-  "patchSha256": "9831d7585a7dd5c6fb8e48aed655b68ad2b0551acb871ccbc417ebef9af34fa2"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2335/patch-2334-2335.hpatch",
+  "patchFrom": 2334,
+  "patchSize": 6404668,
+  "patchSha256": "0df41484fe2c836437185dc80e6924b4f589d3f51e0b062bb7aff8853fdaf7ee"
 }
