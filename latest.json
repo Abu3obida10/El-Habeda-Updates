@@ -1,17 +1,17 @@
 {
-  "versionCode": 2341,
-  "versionName": "1.12.259",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2341/habeda-2341-signed.apk",
-  "sha256": "95ffffcf5308e5220e07f7adfcd59038e7c77a15c4e440d02ec524407842be0b",
-  "size": 123157909,
+  "versionCode": 2342,
+  "versionName": "1.12.260",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2342/habeda-2342-signed.apk",
+  "sha256": "104ec004c71832c631e27b0dde2f85897c32f75a05b7fef9da654730c714a09c",
+  "size": 123223445,
   "changelog": [
-    "بناء ٢٣٤١: التطبيق بقى يقولنا هو بيعلّق فين لما يبدأ جولة.",
-    "- لو تجهيز الجولة خد وقت طويل، التقرير بيبعت الخطوة اللي وقف عندها والوقت — عشان نصلّح السبب مش نزوّد الوقت.",
-    "- أرقام عربية في التوب ١٠ والهاي/لو وعدّاد أنواع الأسئلة: «الأهلي (٤٥)» بدل «الأهلي (45)».",
-    "التحديث من ٢٣٤٠: ٦ ميجا بدل ١٢٣."
+    "بناء ٢٣٤٢: الغرفة بتفضل عايشة لما تبدّل التطبيق وترجع — الكود واللاعبين في مكانهم.",
+    "- لو الغرفة اتقفلت خلاص وأنت بره، بقى فيه زرار «اعمل غرفة جديدة» بدل ما ترجع للرئيسية.",
+    "- بناء الجولة بقى بيوريك هو واقف فين، ولو طال فيه «جرّب تاني» بيلغي المحاولة اللي بتعلّق.",
+    "التحديث من ٢٣٤١: ٦ ميجا بدل ١٢٣."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2341/patch-2340-2341.hpatch",
-  "patchFrom": 2340,
-  "patchSize": 6418382,
-  "patchSha256": "16c85cb98c63125f4211c996d7ddde013dc0801e1cdfebdcce4c51283d46457e"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2342/patch-2341-2342.hpatch",
+  "patchFrom": 2341,
+  "patchSize": 6421336,
+  "patchSha256": "7e7cc56e8586719f1c837062c79a060893dd2277d417076ff741be389bace9a2"
 }
