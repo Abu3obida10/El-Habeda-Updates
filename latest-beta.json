@@ -1,19 +1,19 @@
 {
-  "versionCode": 2318,
-  "versionName": "1.12.235",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2318/habeda-2318-signed.apk",
-  "sha256": "4b4c49f619955d368a49ea408ec1ee4d89fde05bc487e4ef60042f7cc7eec328",
-  "size": 121441958,
+  "versionCode": 2347,
+  "versionName": "1.12.265",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2347/habeda-2347-signed.apk",
+  "sha256": "2ec46088191f014a401bc2eb8dfca3cb6c89b1dd4b0e2661ce081d8e8dd72123",
+  "size": 123223461,
   "changelog": [
-    "بناء ٢٣١٨: غرفة أسرع وأثبت",
-    "- البث بقى فريم واحد للغرفة كلها بدل فريم لكل لاعب، فالغرفة بتستحمل لاعبين أكتر من غير تقطيع.",
-    "- الغرفة بتنضّف ذاكرتها لما النت يقطع، فمفيش تهنيج بعد رجوع الاتصال.",
-    "- عدّ الأصوات بقى أهدى، والنتيجة بتظهر في نفس اللحظة.",
-    "- نبضة الحضور بقت تتبعت لما يحصل تغيير بس، فالغرفة الهادية مش بتاكل نت.",
-    "- سقف اسم اللاعب بقى ٣٢ حرف."
+    "بناء ٢٣٤٧: باب الغرفة والتليفزيون",
+    "- باب الغرفة بيدخل في شاشة التليفزيون: «معاك كود؟ اكتبه» ظاهر، والسطر تحت «افتح غرفة» كامل، وزرار «ادخل» على الشاشة.",
+    "- شريط واحد بس في آخر الشاشة بدل اتنين.",
+    "- غرفة صاحبها مشي: الكارت بيقول «المضيف خرج» بدل ما يبان غرفة شغالة.",
+    "- اسم اللاعب في شريط الترتيب بيبان كامل، مش مقطوع.",
+    "- غرفة صاحبها خرج والغرفة اتقفلت: الشاشة بتقولها للاعب."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2318/patch-2317-2318.hpatch",
-  "patchFrom": 2317,
-  "patchSize": 6842347,
-  "patchSha256": "9ae056c6f2af87d5cccc4534272376dd430e1dac54ad57d9f2c9d690663b1bc6"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2347/patch-2346-2347.hpatch",
+  "patchFrom": 2346,
+  "patchSize": 7064389,
+  "patchSha256": "4694f7aa42a3a054123c58ba88ffc3d7c3e08dca194ffd0ff88fe61d60aac277"
 }
