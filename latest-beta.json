@@ -1,19 +1,17 @@
 {
-  "versionCode": 2347,
-  "versionName": "1.12.265",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2347/habeda-2347-signed.apk",
-  "sha256": "2ec46088191f014a401bc2eb8dfca3cb6c89b1dd4b0e2661ce081d8e8dd72123",
+  "versionCode": 2348,
+  "versionName": "1.12.266",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2348/habeda-2348-signed.apk",
+  "sha256": "ce0d7f60a9ffd37ccb297410adf90588616e0991f1b7d8caf12ab174d0c8c072",
   "size": 123223461,
   "changelog": [
-    "بناء ٢٣٤٧: باب الغرفة والتليفزيون",
-    "- باب الغرفة بيدخل في شاشة التليفزيون: «معاك كود؟ اكتبه» ظاهر، والسطر تحت «افتح غرفة» كامل، وزرار «ادخل» على الشاشة.",
-    "- شريط واحد بس في آخر الشاشة بدل اتنين.",
-    "- غرفة صاحبها مشي: الكارت بيقول «المضيف خرج» بدل ما يبان غرفة شغالة.",
-    "- اسم اللاعب في شريط الترتيب بيبان كامل، مش مقطوع.",
-    "- غرفة صاحبها خرج والغرفة اتقفلت: الشاشة بتقولها للاعب."
+    "بناء ٢٣٤٨: السمات بترجع ألوانها",
+    "- السمات بقت تبدأ بألوانها هي، مش بوضع «تباين عجيب» اللي كان بيحوّل كل سمة لأبيض أو أسود.",
+    "- زرار «سجّل دخولك» بقى مقروء في كل السمات (كان أبيض على أبيض في «عاجي»).",
+    "- إعداد التباين اللي انت اخترته بنفسك مش بيتغيّر."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2347/patch-2346-2347.hpatch",
-  "patchFrom": 2346,
-  "patchSize": 7064389,
-  "patchSha256": "4694f7aa42a3a054123c58ba88ffc3d7c3e08dca194ffd0ff88fe61d60aac277"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2348/patch-2347-2348.hpatch",
+  "patchFrom": 2347,
+  "patchSize": 6430331,
+  "patchSha256": "0e50505cfdd1a12007d00db7b8a58158a6755d80d77e3583b01e7ad324f6003f"
 }
