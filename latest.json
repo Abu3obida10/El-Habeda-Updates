@@ -1,18 +1,18 @@
 {
-  "versionCode": 2344,
-  "versionName": "1.12.262",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2344/habeda-2344-signed.apk",
-  "sha256": "a1643f1cf38e651a90bc82c58836df837e2a1b377a50e283904929b71e09eca1",
-  "size": 123223445,
+  "versionCode": 2345,
+  "versionName": "1.12.263",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2345/habeda-2345-signed.apk",
+  "sha256": "e68743b7c0fb6b5c454151ec3e3fc532db07269a81674b39b72bd09057dfad29",
+  "size": 122690759,
   "changelog": [
-    "بناء ٢٣٤٤: اللوبي بقى يوريك مين معاك في الغرفة وزر «ابدأ» فوق قايمة الألعاب.",
-    "- المضيف شايف «جاوب ٢ من ٣» جنب الساعة، وتيك على اسم كل واحد جاوب.",
-    "- عدد اللاعبين بقى «٣ لاعبين» بدل «٣ من ١٠٠»، وIP التليفون مش بيظهر في الغرفة.",
-    "- «عندك كود من صاحبك؟» رجع جوه الصفحة تحت اسمك، والهيدر زي ما كان.",
-    "التحديث من ٢٣٤٣: ٦ ميجا بدل ١٢٣."
+    "التصويت على الفئة بقى بيملأ الشاشة، وفيه عدّاد بيقول فاضل كام ثانية",
+    "اللاعب بيشوف اختياره في التصويت معلّم بلون وعلامة صح",
+    "«أسئلة وفوازير»: الدكة بتتجدّد لما تقرب تخلص، ومفيش مباراة أطول من البنك",
+    "اللوبي: صف اللاعبين وزر «ابدأ» فوق قائمة الألعاب",
+    "الغرفة: علامة صح جنب اسم اللي جاوب، و«جاوب X من Y» قدام المضيف"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2344/patch-2343-2344.hpatch",
-  "patchFrom": 2343,
-  "patchSize": 6423874,
-  "patchSha256": "cf88f87e55aaa292f3bf380e94edbc2d1eba071fe37e96ee45ed96f792d42d4f"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2345/patch-2344-2345.hpatch",
+  "patchFrom": 2344,
+  "patchSize": 6454369,
+  "patchSha256": "f91a7e93c8963929ca1be7f15a170ca92f688a459d25defb2509539ce4e6b709"
 }
