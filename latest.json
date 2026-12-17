@@ -1,18 +1,16 @@
 {
-  "versionCode": 2345,
-  "versionName": "1.12.263",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2345/habeda-2345-signed.apk",
-  "sha256": "e68743b7c0fb6b5c454151ec3e3fc532db07269a81674b39b72bd09057dfad29",
+  "versionCode": 2346,
+  "versionName": "1.12.264",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2346/habeda-2346-signed.apk",
+  "sha256": "477044189db1cc6953b0d440566fcff4f5eee2bc11eb9e2c33f2f77b6c5feb61",
   "size": 122690759,
   "changelog": [
-    "التصويت على الفئة بقى بيملأ الشاشة، وفيه عدّاد بيقول فاضل كام ثانية",
-    "اللاعب بيشوف اختياره في التصويت معلّم بلون وعلامة صح",
-    "«أسئلة وفوازير»: الدكة بتتجدّد لما تقرب تخلص، ومفيش مباراة أطول من البنك",
-    "اللوبي: صف اللاعبين وزر «ابدأ» فوق قائمة الألعاب",
-    "الغرفة: علامة صح جنب اسم اللي جاوب، و«جاوب X من Y» قدام المضيف"
+    "الخروج من الغرفة بقى فوري: الباب بيفتح مع الدوس، ومش مستني رد السيرفر",
+    "تصويت الفئة بيملأ الشاشة وفيه عدّاد ثواني، واختيار اللاعب معلّم",
+    "«أسئلة وفوازير»: الدكة بتتجدّد ومفيش مباراة أطول من البنك"
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2345/patch-2344-2345.hpatch",
-  "patchFrom": 2344,
-  "patchSize": 6454369,
-  "patchSha256": "f91a7e93c8963929ca1be7f15a170ca92f688a459d25defb2509539ce4e6b709"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2346/patch-2345-2346.hpatch",
+  "patchFrom": 2345,
+  "patchSize": 6430367,
+  "patchSha256": "466414e8b4f744ac1c35cd2fc711f6439a8c826446bd15f55ad66d7adf74acdb"
 }
