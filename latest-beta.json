@@ -1,17 +1,19 @@
 {
-  "versionCode": 2348,
-  "versionName": "1.12.266",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2348/habeda-2348-signed.apk",
-  "sha256": "ce0d7f60a9ffd37ccb297410adf90588616e0991f1b7d8caf12ab174d0c8c072",
-  "size": 123223461,
+  "versionCode": 2349,
+  "versionName": "1.12.267",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2349/habeda-2349-signed.apk",
+  "sha256": "ea23760c92ef28417f71b1b73d7212cda7ad2d870d11da6cb22cb66647db0a70",
+  "size": 123624076,
   "changelog": [
-    "بناء ٢٣٤٨: السمات بترجع ألوانها",
-    "- السمات بقت تبدأ بألوانها هي، مش بوضع «تباين عجيب» اللي كان بيحوّل كل سمة لأبيض أو أسود.",
-    "- زرار «سجّل دخولك» بقى مقروء في كل السمات (كان أبيض على أبيض في «عاجي»).",
-    "- إعداد التباين اللي انت اخترته بنفسك مش بيتغيّر."
+    "صفحة القواعد بقت بتوصل لآخر سطر على شاشة التليفزيون.",
+    "الغرفة بتقول لما صاحبها يخرج بدل لوبي فاضي.",
+    "كلمة سر الغرفة بتوصل لصاحبك مع الكود.",
+    "بنك أسئلة جديد بمستويات، والفلتر بيقرأ المستويات من البنك نفسه.",
+    "صور المشايخ في «خمّن الصورة».",
+    "سقف صوت الغرفة ٨، وفوقه الغرفة بتقول إنك هتسمع بس."
   ],
-  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2348/patch-2347-2348.hpatch",
-  "patchFrom": 2347,
-  "patchSize": 6430331,
-  "patchSha256": "0e50505cfdd1a12007d00db7b8a58158a6755d80d77e3583b01e7ad324f6003f"
+  "patchUrl": "https://github.com/Abu3obida10/El-Habeda-Updates/releases/download/build-2349/patch-2348-2349.hpatch",
+  "patchFrom": 2348,
+  "patchSize": 11668330,
+  "patchSha256": "36ac3cca056885431893729cceafc04f23620f30f2ed21efabe5b496a978207b"
 }
