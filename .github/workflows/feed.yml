@@ -1,0 +1,101 @@
+# Keeps the feed the app reads in step with the releases.
+#
+# The app's «حدّث دلوقتي» reads latest-beta.json (test channel) and latest.json (everyone) from this
+# repo's main branch. For ten builds nothing wrote them, so every phone was told the feed was behind
+# and no update was ever offered.
+#
+# Two feeds, two rules:
+#   latest-beta.json - written on every published PRERELEASE. Nobody sees it unless they turned the
+#                      test channel on.
+#   latest.json      - written only on the owner's word: a release published as NOT a prerelease, or
+#                      a manual workflow_dispatch that names the tag and says channel=stable. A stable
+#                      release moves BOTH feeds, so the beta channel is never behind the public one.
+#
+# Every write is gated before it is committed, not reported after: the feed must carry all five
+# fields, the versionCode is the one inside the APK's own manifest (read from the downloaded bytes,
+# not from the build number), it must be greater than the code the feed already serves, and the
+# sha256 and size are the ones computed from those bytes and checked against GitHub's digest. A
+# patch is written only when it starts at the build the feed serves, and its patchFrom is that
+# build's versionCode - a patchFrom pointing at a build nobody has is what made every player
+# download 121 MB for nothing.
+name: feed
+
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to publish (e.g. build-2380)'
+        required: true
+      channel:
+        description: 'Which feed: beta or stable'
+        required: true
+        default: 'beta'
+
+permissions:
+  contents: write
+
+# One run at a time per tag: two runs writing the same feed would race on the push.
+concurrency:
+  group: feed-${{ github.event.release.tag_name || github.event.inputs.tag }}
+  cancel-in-progress: false
+
+jobs:
+  # ---------------------------------------------------------------- test channel
+  beta:
+    if: github.event_name == 'release' && github.event.release.prerelease == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write and gate latest-beta.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.release.tag_name }}
+          FEED: latest-beta.json
+        run: python3 .github/scripts/write_feed.py
+      - name: commit when it changed
+        run: bash .github/scripts/commit_feed.sh latest-beta.json
+
+  # ---------------------------------------------------------------- everyone
+  stable:
+    if: |
+      (github.event_name == 'release' && github.event.release.prerelease == false) ||
+      (github.event_name == 'workflow_dispatch' && github.event.inputs.channel == 'stable')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # latest.json first: if it fails its gate the job stops here, before the beta feed is touched.
+      - name: write and gate latest.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event_name == 'release' && github.event.release.tag_name || github.event.inputs.tag }}
+          FEED: latest.json
+        run: python3 .github/scripts/write_feed.py
+      # The beta feed may never fall behind the public one: a tester who updates from beta would be
+      # handed an older build. It moves with every stable release, and it is left alone only when it
+      # already serves something newer.
+      - name: write and gate latest-beta.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event_name == 'release' && github.event.release.tag_name || github.event.inputs.tag }}
+          FEED: latest-beta.json
+          FEED_AHEAD_OK: '1'
+        run: python3 .github/scripts/write_feed.py
+      - name: commit what changed
+        run: bash .github/scripts/commit_feed.sh latest.json latest-beta.json
+
+  # ---------------------------------------------------------------- manual beta
+  beta_manual:
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.channel == 'beta'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write and gate latest-beta.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.inputs.tag }}
+          FEED: latest-beta.json
+        run: python3 .github/scripts/write_feed.py
+      - name: commit when it changed
+        run: bash .github/scripts/commit_feed.sh latest-beta.json
